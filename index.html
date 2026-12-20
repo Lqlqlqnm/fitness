@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light"><meta name="theme-color" content="#193e36">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="健身日程">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="img/icons/apple-touch-icon.png">
+<title>我的健身日程</title>
+<link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/data.js"></script><script defer src="assets/core.js"></script><script defer src="assets/app.js"></script><script defer src="assets/offline.js"></script>
+</head>
+<body>
+<a class="skip" href="#main" data-scroll="main">跳到内容</a>
+<header class="site-header"><div class="header-inner"><a class="brand" href="#today"><span class="brand-mark" aria-hidden="true">↗</span><span>我的健身日程<small>吃好 · 练稳 · 慢慢进步</small></span></a><div class="header-actions"><button data-action="safety" class="quiet">安全须知</button><button data-action="settings" class="quiet">阶段设置</button></div></div></header>
+<nav class="main-nav" aria-label="主要页面"><a href="#today" data-view="today">今天</a><a href="#week" data-view="week">一周安排</a><a href="#library" data-view="library">动作与知识</a><a href="#records" data-view="records">记录与复盘</a></nav>
+<div class="device-bar"><span id="offline-status" role="status">正在检查离线准备…</span><button data-action="mobile">手机与离线</button></div>
+<input id="backup-file" type="file" accept=".json,application/json" hidden aria-label="选择健身记录备份">
+<div id="storage-warning" class="storage-warning" role="alert" hidden></div>
+<main id="main" tabindex="-1"></main>
+<footer class="site-footer">个人方案整理版 · 健康信息仅保存在此浏览器，不上传、不自动跨设备同步。<br>可在“记录与复盘”导出、导入备份；清理网站数据可能丢失记录。<br>视频需联网；原计划日期为2026-10-26，身体状态和目标仍需本人确认。</footer>
+<div id="notice" role="status" aria-live="polite"></div>
+<aside id="timer" class="timer" aria-label="休息计时器" hidden><div><small>组间休息 · 可提前结束</small><strong id="timer-value">01:30</strong></div><button data-action="timer-pause" id="timer-pause">暂停</button><button data-action="timer-close" aria-label="关闭计时器">✕</button></aside>
+<dialog id="panel" aria-labelledby="panel-title"><div class="dialog-top"><h2 id="panel-title"></h2><button data-action="close-panel" class="close">✕ 关闭</button></div><div id="panel-body"></div></dialog>
+<dialog id="image-viewer" aria-labelledby="image-title"><div class="image-top"><h2 id="image-title">动作关键帧</h2><button data-action="close-image" class="close" autofocus>✕ 关闭</button></div><figure><img alt=""><figcaption></figcaption></figure></dialog>
+<noscript><p class="noscript">此日程需要启用JavaScript。你仍可打开 <a href="动作手册.html">原动作手册</a> 和同目录的原始饮食、训练计划。</p></noscript>
+</body>
+</html>

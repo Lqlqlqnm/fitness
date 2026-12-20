@@ -1,0 +1,1813 @@
+{
+  "captured_date": "2026-12-03",
+  "method": "Real browser paused video screenshot; crop to video content, no generated imagery. Original source PNGs retained under _tmp/_tmp-keyframe-sample/. Added 2026-12-20: 17 actions extracted with ffmpeg from downloaded Bilibili source videos (same video as each card video field); timestamps/poses/crops visually checked. No generated imagery.",
+  "actions": [
+    {
+      "bvid": "BV1Eo4y1f7Nh",
+      "slug": "squat",
+      "name": "弹力带深蹲",
+      "author": "大奎1990",
+      "title": "【家庭健身】 弹力带深蹲",
+      "times": [
+        35,
+        44.5
+      ],
+      "labels": [
+        "准备姿势",
+        "下蹲姿势"
+      ],
+      "cues": [
+        "看站距、脚下带子和双手位置。",
+        "对照髋、膝和躯干的位置变化。"
+      ],
+      "note": "截图是手持弹力带版本；下方课表文字是绕肩版本，固定方式不同。截图用于姿势对照，不代表每个人都应达到相同蹲深，也不能替代完整动态演示。",
+      "frames": [
+        {
+          "url": "https://www.bilibili.com/video/BV1Eo4y1f7Nh/?t=25&autoplay=0&vd_source=74f051f561ea1ad9d9e18360a0695539",
+          "title": "【家庭健身】 弹力带深蹲",
+          "author": "大奎1990",
+          "time": 35,
+          "paused": true,
+          "ready": 4,
+          "seeking": false,
+          "rect": {
+            "x": 124.5,
+            "y": 168,
+            "width": 668,
+            "height": 376,
+            "top": 168,
+            "right": 792.5,
+            "bottom": 544,
+            "left": 124.5
+          },
+          "viewport": {
+            "width": 1312,
+            "height": 556
+          },
+          "source": "source-squat-35s.png",
+          "crop": [
+            249,
+            336,
+            1585,
+            1088
+          ],
+          "image": "squat-start.jpg",
+          "sha256": "4a417eba6b8db030fe4087f71749787d35583f48eda9fab83fc506d5685031fd",
+          "verification": "Browser seek completed; paused=true, readyState>=2, seeking=false; URL/title/pose/subtitles visually checked",
+          "width": 1336,
+          "height": 752,
+          "label": "准备姿势",
+          "caption": "看站距、脚下带子和双手位置。"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1Eo4y1f7Nh/?t=25&autoplay=0&vd_source=74f051f561ea1ad9d9e18360a0695539",
+          "title": "【家庭健身】 弹力带深蹲",
+          "author": "大奎1990",
+          "time": 44.5,
+          "paused": true,
+          "ready": 4,
+          "seeking": false,
+          "rect": {
+            "x": 124.5,
+            "y": 168,
+            "width": 668,
+            "height": 376,
+            "top": 168,
+            "right": 792.5,
+            "bottom": 544,
+            "left": 124.5
+          },
+          "viewport": {
+            "width": 1312,
+            "height": 556
+          },
+          "source": "source-squat-44-5s.png",
+          "crop": [
+            249,
+            336,
+            1585,
+            1088
+          ],
+          "image": "squat-action.jpg",
+          "sha256": "77dcde663737b4c677bba393b312448b3f34d930d951f1efbf4e0b5c5501bad9",
+          "verification": "Browser seek completed; paused=true, readyState>=2, seeking=false; URL/title/pose/subtitles visually checked",
+          "width": 1336,
+          "height": 752,
+          "label": "下蹲姿势",
+          "caption": "对照髋、膝和躯干的位置变化。"
+        }
+      ]
+    },
+    {
+      "bvid": "BV12Hpez1EVv",
+      "slug": "split",
+      "name": "保加利亚分腿蹲",
+      "author": "跟着油管去健身",
+      "title": "别再把保加利亚分腿蹲搞砸了（正确姿势！）",
+      "times": [
+        56,
+        190
+      ],
+      "labels": [
+        "后脚放好 / 准备",
+        "负重下蹲"
+      ],
+      "cues": [
+        "后脚搭在长凳上，观察前后脚的位置。",
+        "看前腿、后膝与躯干的相对位置。"
+      ],
+      "note": "两帧来自同一视频的不同讲解段；第一帧空手摆位，第二帧持哑铃示范。器械和重量不等于课表要求，请结合完整视频理解，不照搬示范者的蹲深。",
+      "frames": [
+        {
+          "url": "https://www.bilibili.com/video/BV12Hpez1EVv/?t=88&autoplay=0&vd_source=74f051f561ea1ad9d9e18360a0695539",
+          "title": "别再把保加利亚分腿蹲搞砸了（正确姿势！）",
+          "author": "跟着油管去健身",
+          "time": 56,
+          "displayedFrame": {
+            "mediaTime": 56,
+            "presentedFrames": 3036
+          },
+          "paused": true,
+          "ready": 4,
+          "seeking": false,
+          "intrinsic": {
+            "width": 1920,
+            "height": 1080
+          },
+          "rect": {
+            "x": 124.5,
+            "y": 168,
+            "width": 668,
+            "height": 376,
+            "top": 168,
+            "right": 792.5,
+            "bottom": 544,
+            "left": 124.5
+          },
+          "viewport": {
+            "width": 1312,
+            "height": 556
+          },
+          "player_crop": [
+            249,
+            336,
+            1585,
+            1088
+          ],
+          "source": "source-split-56s.png",
+          "image": "split-start.jpg",
+          "crop": [
+            249,
+            336,
+            1585,
+            1088
+          ],
+          "width": 1336,
+          "height": 752,
+          "label": "后脚放好 / 准备",
+          "caption": "后脚搭在长凳上，观察前后脚的位置。",
+          "sha256": "aed42444d776e1c4806946735f01363fdcbcff2cda47eeac200f9016c239cca6",
+          "verification": "Browser seek completed; paused=true, readyState>=2, seeking=false; URL/title/pose/subtitles visually checked"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV12Hpez1EVv/?t=88&autoplay=0&vd_source=74f051f561ea1ad9d9e18360a0695539",
+          "title": "别再把保加利亚分腿蹲搞砸了（正确姿势！）",
+          "author": "跟着油管去健身",
+          "time": 190,
+          "displayedFrame": {
+            "mediaTime": 190,
+            "presentedFrames": 3037
+          },
+          "paused": true,
+          "ready": 4,
+          "seeking": false,
+          "intrinsic": {
+            "width": 1920,
+            "height": 1080
+          },
+          "rect": {
+            "x": 124.5,
+            "y": 168,
+            "width": 668,
+            "height": 376,
+            "top": 168,
+            "right": 792.5,
+            "bottom": 544,
+            "left": 124.5
+          },
+          "viewport": {
+            "width": 1312,
+            "height": 556
+          },
+          "player_crop": [
+            249,
+            336,
+            1585,
+            1088
+          ],
+          "source": "source-split-190s.png",
+          "image": "split-action.jpg",
+          "crop": [
+            249,
+            336,
+            1585,
+            1088
+          ],
+          "width": 1336,
+          "height": 752,
+          "label": "负重下蹲",
+          "caption": "看前腿、后膝与躯干的相对位置。",
+          "sha256": "7484c97d1c98f8696eb733dcce1a7cfb20225a93ac9fff42c9ad199f902effaf",
+          "verification": "Browser seek completed; paused=true, readyState>=2, seeking=false; URL/title/pose/subtitles visually checked"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1Q5411H7vW",
+      "slug": "rdl",
+      "name": "单腿罗马尼亚硬拉",
+      "author": "戴夫健身",
+      "title": "「深蹲大学」如何做单腿罗马尼亚硬拉",
+      "times": [
+        340,
+        344
+      ],
+      "labels": [
+        "站立准备",
+        "髋部铰链 / 前倾"
+      ],
+      "cues": [
+        "看支撑脚、持壶手与躯干位置。",
+        "对照躯干与后抬腿的连线、髋部位置。"
+      ],
+      "note": "视频此段用辅助弹力带提示姿势，并有教练在旁指导；辅助带不是课表新增要求，壶铃重量也不按画面照搬。",
+      "frames": [
+        {
+          "url": "https://www.bilibili.com/video/BV1Q5411H7vW/?t=146&autoplay=0&vd_source=74f051f561ea1ad9d9e18360a0695539",
+          "title": "「深蹲大学」如何做单腿罗马尼亚硬拉",
+          "author": "戴夫健身",
+          "time": 340,
+          "displayedFrame": {
+            "mediaTime": 339.99,
+            "presentedFrames": 2422
+          },
+          "paused": true,
+          "ready": 4,
+          "seeking": false,
+          "intrinsic": {
+            "width": 1280,
+            "height": 720
+          },
+          "rect": {
+            "x": 124.5,
+            "y": 168,
+            "width": 668,
+            "height": 376,
+            "top": 168,
+            "right": 792.5,
+            "bottom": 544,
+            "left": 124.5
+          },
+          "viewport": {
+            "width": 1312,
+            "height": 556
+          },
+          "player_crop": [
+            249,
+            336,
+            1585,
+            1088
+          ],
+          "source": "source-rdl-340s.png",
+          "image": "rdl-start.jpg",
+          "crop": [
+            249,
+            336,
+            1585,
+            1088
+          ],
+          "width": 1336,
+          "height": 752,
+          "label": "站立准备",
+          "caption": "看支撑脚、持壶手与躯干位置。",
+          "sha256": "060238d085826760a6abc5fb91c2c004626b489df134442db50cef684f547192",
+          "verification": "Browser seek completed; paused=true, readyState>=2, seeking=false; URL/title/pose/subtitles visually checked"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1Q5411H7vW/?t=146&autoplay=0&vd_source=74f051f561ea1ad9d9e18360a0695539",
+          "title": "「深蹲大学」如何做单腿罗马尼亚硬拉",
+          "author": "戴夫健身",
+          "time": 344,
+          "displayedFrame": {
+            "mediaTime": 343.99,
+            "presentedFrames": 2423
+          },
+          "paused": true,
+          "ready": 4,
+          "seeking": false,
+          "intrinsic": {
+            "width": 1280,
+            "height": 720
+          },
+          "rect": {
+            "x": 124.5,
+            "y": 168,
+            "width": 668,
+            "height": 376,
+            "top": 168,
+            "right": 792.5,
+            "bottom": 544,
+            "left": 124.5
+          },
+          "viewport": {
+            "width": 1312,
+            "height": 556
+          },
+          "player_crop": [
+            249,
+            336,
+            1585,
+            1088
+          ],
+          "source": "source-rdl-344s.png",
+          "image": "rdl-action.jpg",
+          "crop": [
+            249,
+            336,
+            1585,
+            1088
+          ],
+          "width": 1336,
+          "height": 752,
+          "label": "髋部铰链 / 前倾",
+          "caption": "对照躯干与后抬腿的连线、髋部位置。",
+          "sha256": "ab7af2d702bc9dcd78b69d2d72a6e045ab80da16e45ccfbc7d9ad28e7b459605",
+          "verification": "Browser seek completed; paused=true, readyState>=2, seeking=false; URL/title/pose/subtitles visually checked"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1M2c5zGEb4",
+      "slug": "row",
+      "name": "弹力带划船",
+      "author": "hklyfccnndf",
+      "title": "彈力帶划船",
+      "times": [
+        123,
+        126
+      ],
+      "labels": [
+        "手臂前伸",
+        "屈肘拉回"
+      ],
+      "cues": [
+        "看坐姿、屈膝与手臂前伸位置。",
+        "看手部、肘部与躯干的相对位置。"
+      ],
+      "note": "视频为脚底固定弹力带的坐姿版本；课表是门锚低位版本，固定点不同。原视频清晰度较低，点击大图查看；不要把脚底固定方式当作门锚安装示范。",
+      "frames": [
+        {
+          "url": "https://www.bilibili.com/video/BV1M2c5zGEb4/?t=113&autoplay=0&vd_source=74f051f561ea1ad9d9e18360a0695539",
+          "title": "彈力帶划船",
+          "author": "hklyfccnndf",
+          "time": 123,
+          "displayedFrame": {
+            "mediaTime": 123,
+            "presentedFrames": 4327
+          },
+          "paused": true,
+          "ready": 4,
+          "seeking": false,
+          "intrinsic": {
+            "width": 640,
+            "height": 360
+          },
+          "rect": {
+            "x": 124.5,
+            "y": 168,
+            "width": 668,
+            "height": 376,
+            "top": 168,
+            "right": 792.5,
+            "bottom": 544,
+            "left": 124.5
+          },
+          "viewport": {
+            "width": 1312,
+            "height": 556
+          },
+          "player_crop": [
+            249,
+            336,
+            1585,
+            1088
+          ],
+          "source": "source-row-123s.png",
+          "image": "row-start.jpg",
+          "crop": [
+            249,
+            336,
+            1585,
+            1088
+          ],
+          "width": 1336,
+          "height": 752,
+          "label": "手臂前伸",
+          "caption": "看坐姿、屈膝与手臂前伸位置。",
+          "sha256": "3498871648b828cf058793136a475649d9b51d93add0ac039bd4c71f47f1e29e",
+          "verification": "Browser seek completed; paused=true, readyState>=2, seeking=false; URL/title/pose/subtitles visually checked"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1M2c5zGEb4/?t=113&autoplay=0&vd_source=74f051f561ea1ad9d9e18360a0695539",
+          "title": "彈力帶划船",
+          "author": "hklyfccnndf",
+          "time": 126,
+          "displayedFrame": {
+            "mediaTime": 126,
+            "presentedFrames": 4328
+          },
+          "paused": true,
+          "ready": 4,
+          "seeking": false,
+          "intrinsic": {
+            "width": 640,
+            "height": 360
+          },
+          "rect": {
+            "x": 124.5,
+            "y": 168,
+            "width": 668,
+            "height": 376,
+            "top": 168,
+            "right": 792.5,
+            "bottom": 544,
+            "left": 124.5
+          },
+          "viewport": {
+            "width": 1312,
+            "height": 556
+          },
+          "player_crop": [
+            249,
+            336,
+            1585,
+            1088
+          ],
+          "source": "source-row-126s.png",
+          "image": "row-action.jpg",
+          "crop": [
+            249,
+            336,
+            1585,
+            1088
+          ],
+          "width": 1336,
+          "height": 752,
+          "label": "屈肘拉回",
+          "caption": "看手部、肘部与躯干的相对位置。",
+          "sha256": "8b54d55522bc4174796670bc2ff1d3c44d74fa1316fd39b6a4ce30e844783a81",
+          "verification": "Browser seek completed; paused=true, readyState>=2, seeking=false; URL/title/pose/subtitles visually checked"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1wZ421e7K2",
+      "slug": "facepull",
+      "name": "面拉",
+      "author": "凯圣王",
+      "title": "绳索面拉详解",
+      "times": [
+        276,
+        280
+      ],
+      "labels": [
+        "手臂前伸",
+        "拉回 / 外旋"
+      ],
+      "cues": [
+        "看手臂前伸和绳索方向。",
+        "看教练指导下手部拉回与外旋的位置。"
+      ],
+      "note": "视频使用健身房绳索器械，并有教练辅助指导；课表使用弹力带，器械、阻力与固定方式不同。竖屏图片仅移除播放器两侧空黑边，未裁切原视频画面。",
+      "frames": [
+        {
+          "url": "https://www.bilibili.com/video/BV1wZ421e7K2/?t=183&autoplay=0&vd_source=74f051f561ea1ad9d9e18360a0695539",
+          "title": "绳索面拉详解",
+          "author": "凯圣王",
+          "time": 276,
+          "displayedFrame": {
+            "mediaTime": 276,
+            "presentedFrames": 4631
+          },
+          "paused": true,
+          "ready": 4,
+          "seeking": false,
+          "intrinsic": {
+            "width": 1080,
+            "height": 1920
+          },
+          "rect": {
+            "x": 41,
+            "y": 168,
+            "width": 1123,
+            "height": 632,
+            "top": 168,
+            "right": 1164,
+            "bottom": 800,
+            "left": 41
+          },
+          "viewport": {
+            "width": 1600,
+            "height": 1100
+          },
+          "player_crop": [
+            41,
+            168,
+            1164,
+            800
+          ],
+          "source": "source-facepull-276s.png",
+          "image": "facepull-start.jpg",
+          "crop": [
+            425,
+            168,
+            780,
+            800
+          ],
+          "width": 355,
+          "height": 632,
+          "label": "手臂前伸",
+          "caption": "看手臂前伸和绳索方向。",
+          "sha256": "59c02764383812979608abffd972f9950631ff8a06d61baad4e00e9c3eb9b8a9",
+          "verification": "Browser seek completed; paused=true, readyState>=2, seeking=false; URL/title/pose/subtitles visually checked"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1wZ421e7K2/?t=183&autoplay=0&vd_source=74f051f561ea1ad9d9e18360a0695539",
+          "title": "绳索面拉详解",
+          "author": "凯圣王",
+          "time": 280,
+          "displayedFrame": {
+            "mediaTime": 280,
+            "presentedFrames": 4632
+          },
+          "paused": true,
+          "ready": 4,
+          "seeking": false,
+          "intrinsic": {
+            "width": 1080,
+            "height": 1920
+          },
+          "rect": {
+            "x": 41,
+            "y": 168,
+            "width": 1123,
+            "height": 632,
+            "top": 168,
+            "right": 1164,
+            "bottom": 800,
+            "left": 41
+          },
+          "viewport": {
+            "width": 1600,
+            "height": 1100
+          },
+          "player_crop": [
+            41,
+            168,
+            1164,
+            800
+          ],
+          "source": "source-facepull-280s.png",
+          "image": "facepull-action.jpg",
+          "crop": [
+            425,
+            168,
+            780,
+            800
+          ],
+          "width": 355,
+          "height": 632,
+          "label": "拉回 / 外旋",
+          "caption": "看教练指导下手部拉回与外旋的位置。",
+          "sha256": "f1720caf14dbc27e6ea79173db27cea5d580c959312edb440e99d1ddeb98d787",
+          "verification": "Browser seek completed; paused=true, readyState>=2, seeking=false; URL/title/pose/subtitles visually checked"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1RXdUBiEsa",
+      "slug": "deadbug",
+      "name": "死虫式",
+      "author": "哆戛酱-不是阿里嘎多",
+      "title": "一个标准的死虫式动作",
+      "times": [
+        35,
+        69.8
+      ],
+      "labels": [
+        "仰卧准备",
+        "对侧手脚伸展中"
+      ],
+      "cues": [
+        "看双手指向上方、双腿抬起屈膝。",
+        "观察对侧手脚分开伸展的过程。"
+      ],
+      "note": "选用准备与对侧伸展阶段，已排除原视频“同手同脚”的错误演示段。伸展幅度不按截图硬凑；竖屏图片仅移除播放器空黑边，保留原字幕与水印。",
+      "frames": [
+        {
+          "url": "https://www.bilibili.com/video/BV1RXdUBiEsa/?t=0&autoplay=0&vd_source=74f051f561ea1ad9d9e18360a0695539",
+          "title": "一个标准的死虫式动作",
+          "author": "哆戛酱-不是阿里嘎多",
+          "time": 35,
+          "displayedFrame": {
+            "mediaTime": 35,
+            "presentedFrames": 1148
+          },
+          "paused": true,
+          "ready": 4,
+          "seeking": false,
+          "intrinsic": {
+            "width": 1080,
+            "height": 1920
+          },
+          "rect": {
+            "x": 41,
+            "y": 168,
+            "width": 1123,
+            "height": 632,
+            "top": 168,
+            "right": 1164,
+            "bottom": 800,
+            "left": 41
+          },
+          "viewport": {
+            "width": 1600,
+            "height": 1100
+          },
+          "player_crop": [
+            41,
+            168,
+            1164,
+            800
+          ],
+          "source": "source-deadbug-35s.png",
+          "image": "deadbug-start.jpg",
+          "crop": [
+            425,
+            168,
+            780,
+            800
+          ],
+          "width": 355,
+          "height": 632,
+          "label": "仰卧准备",
+          "caption": "看双手指向上方、双腿抬起屈膝。",
+          "sha256": "1315bd864c28309deda1a58271a7eeb050abc0efb32675aedfedb779d501a2b5",
+          "verification": "Browser seek completed; paused=true, readyState>=2, seeking=false; URL/title/pose/subtitles visually checked"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1RXdUBiEsa/?t=0&autoplay=0&vd_source=74f051f561ea1ad9d9e18360a0695539",
+          "title": "一个标准的死虫式动作",
+          "author": "哆戛酱-不是阿里嘎多",
+          "time": 69.8,
+          "displayedFrame": {
+            "mediaTime": 69.8,
+            "presentedFrames": 1149
+          },
+          "paused": true,
+          "ready": 4,
+          "seeking": false,
+          "intrinsic": {
+            "width": 1080,
+            "height": 1920
+          },
+          "rect": {
+            "x": 41,
+            "y": 168,
+            "width": 1123,
+            "height": 632,
+            "top": 168,
+            "right": 1164,
+            "bottom": 800,
+            "left": 41
+          },
+          "viewport": {
+            "width": 1600,
+            "height": 1100
+          },
+          "player_crop": [
+            41,
+            168,
+            1164,
+            800
+          ],
+          "source": "source-deadbug-69-8s.png",
+          "image": "deadbug-action.jpg",
+          "crop": [
+            425,
+            168,
+            780,
+            800
+          ],
+          "width": 355,
+          "height": 632,
+          "label": "对侧手脚伸展中",
+          "caption": "观察对侧手脚分开伸展的过程。",
+          "sha256": "f8fb3ec576252d56d232ece75c522e651b74c6c721bbddd6b5ccec7f6dbe1fe5",
+          "verification": "Browser seek completed; paused=true, readyState>=2, seeking=false; URL/title/pose/subtitles visually checked"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1p3411t7y8",
+      "slug": "pushup",
+      "name": "俯卧撑（先解锁标准版）",
+      "author": "抗鸭少女Abby",
+      "title": "力量很弱，如何解锁俯卧撑？只需3步，从0-20+！",
+      "times": [
+        194.2,
+        195.2
+      ],
+      "labels": [
+        "最高点（准备）",
+        "下降到最低点"
+      ],
+      "cues": [
+        "看双手略宽于肩，头、躯干、髋保持一条直线。",
+        "看肘与躯干自然夹角、腰不塌，降到能控制的深度。"
+      ],
+      "note": "截图取自原视频 3:14–3:16 的侧面标准自重俯卧撑；前段为跪姿和扶墙退阶教学。最低点幅度仅作对照，按个人可控范围完成，不必照搬。",
+      "frames": [
+        {
+          "url": "https://www.bilibili.com/video/BV1p3411t7y8/?t=194",
+          "title": "力量很弱，如何解锁俯卧撑？只需3步，从0-20+！",
+          "author": "抗鸭少女Abby",
+          "time": 194.2,
+          "intrinsic": {
+            "width": 1280,
+            "height": 720
+          },
+          "source_video": "_tmp/_tmp-keyframes/pushup.mp4",
+          "image": "pushup-start.jpg",
+          "crop": null,
+          "width": 1336,
+          "height": 752,
+          "label": "最高点（准备）",
+          "caption": "看双手略宽于肩，头、躯干、髋保持一条直线。",
+          "sha256": "cacc833b4e3e0561ab2b86055ba2dd3f76d044bf82440759a037189d300c3a95",
+          "verification": "ffmpeg frame extraction; timestamp, pose, subtitles/overlays and crop visually checked; no generated imagery"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1p3411t7y8/?t=195",
+          "title": "力量很弱，如何解锁俯卧撑？只需3步，从0-20+！",
+          "author": "抗鸭少女Abby",
+          "time": 195.2,
+          "intrinsic": {
+            "width": 1280,
+            "height": 720
+          },
+          "source_video": "_tmp/_tmp-keyframes/pushup.mp4",
+          "image": "pushup-action.jpg",
+          "crop": null,
+          "width": 1336,
+          "height": 752,
+          "label": "下降到最低点",
+          "caption": "看肘与躯干自然夹角、腰不塌，降到能控制的深度。",
+          "sha256": "efab0d43440039f620dc158831860dd66911efb126638f1e28ce767af0594b42",
+          "verification": "ffmpeg frame extraction; timestamp, pose, subtitles/overlays and crop visually checked; no generated imagery"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1Lb411t7G1",
+      "slug": "press",
+      "name": "弹力带肩推（踩带）",
+      "author": "夏教练讲腿型",
+      "title": "弹力带肩部推举，三角肌前束训练",
+      "times": [
+        82.5,
+        100
+      ],
+      "labels": [
+        "肩侧持带（准备）",
+        "推起"
+      ],
+      "cues": [
+        "看双脚踩带、双手持带于肩侧，躯干直立。",
+        "看手臂向上推直，肋骨和骨盆稳定、不后仰。"
+      ],
+      "note": "视频为站姿双脚踩带、双手过顶推举；两侧装饰边栏已裁掉。330 秒后的分腿单臂推举为变式，未采用。",
+      "frames": [
+        {
+          "url": "https://www.bilibili.com/video/BV1Lb411t7G1/?t=82",
+          "title": "弹力带肩部推举，三角肌前束训练",
+          "author": "夏教练讲腿型",
+          "time": 82.5,
+          "intrinsic": {
+            "width": 1920,
+            "height": 1080
+          },
+          "source_video": "_tmp/_tmp-keyframes/press.mp4",
+          "image": "press-start.jpg",
+          "crop": [
+            452,
+            0,
+            1016,
+            1080
+          ],
+          "width": 650,
+          "height": 691,
+          "label": "肩侧持带（准备）",
+          "caption": "看双脚踩带、双手持带于肩侧，躯干直立。",
+          "sha256": "35d2ea279c893a4d5c717d1180d42dd7f79a14a00d0fe4988572b097a003cb07",
+          "verification": "ffmpeg frame extraction; timestamp, pose, subtitles/overlays and crop visually checked; no generated imagery"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1Lb411t7G1/?t=100",
+          "title": "弹力带肩部推举，三角肌前束训练",
+          "author": "夏教练讲腿型",
+          "time": 100,
+          "intrinsic": {
+            "width": 1920,
+            "height": 1080
+          },
+          "source_video": "_tmp/_tmp-keyframes/press.mp4",
+          "image": "press-action.jpg",
+          "crop": [
+            452,
+            0,
+            1016,
+            1080
+          ],
+          "width": 650,
+          "height": 691,
+          "label": "推起",
+          "caption": "看手臂向上推直，肋骨和骨盆稳定、不后仰。",
+          "sha256": "1abc85ab7a7cff0f9f6d83e92dfe0ce1154e0e7b3124837b481a4791df2404e7",
+          "verification": "ffmpeg frame extraction; timestamp, pose, subtitles/overlays and crop visually checked; no generated imagery"
+        }
+      ]
+    },
+    {
+      "bvid": "BV19r421x7sX",
+      "slug": "lateral",
+      "name": "弹力带侧平举",
+      "author": "苏绍平",
+      "title": "弹力带侧平举，训练三角肌中束",
+      "times": [
+        35,
+        42
+      ],
+      "labels": [
+        "体侧起始",
+        "侧平举至肩高"
+      ],
+      "cues": [
+        "看双脚踩带、双手持带置于体侧，肘微屈。",
+        "看手臂抬到与肩同高、肘微屈，肩不耸起。"
+      ],
+      "note": "视频为双脚踩带、双手同时侧平举；课表文字按单侧踩带描述，固定方式略有差异。示范者赤膊、户外自然光，画面无字幕。",
+      "frames": [
+        {
+          "url": "https://www.bilibili.com/video/BV19r421x7sX/?t=35",
+          "title": "弹力带侧平举，训练三角肌中束",
+          "author": "苏绍平",
+          "time": 35,
+          "intrinsic": {
+            "width": 1280,
+            "height": 720
+          },
+          "source_video": "_tmp/_tmp-keyframes/lateral.mp4",
+          "image": "lateral-start.jpg",
+          "crop": null,
+          "width": 1336,
+          "height": 752,
+          "label": "体侧起始",
+          "caption": "看双脚踩带、双手持带置于体侧，肘微屈。",
+          "sha256": "17c7b290cb6ac83d991ea19f2fd1c919d0c2f47477869f1e8fdc4fe18f07f4f3",
+          "verification": "ffmpeg frame extraction; timestamp, pose, subtitles/overlays and crop visually checked; no generated imagery"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV19r421x7sX/?t=42",
+          "title": "弹力带侧平举，训练三角肌中束",
+          "author": "苏绍平",
+          "time": 42,
+          "intrinsic": {
+            "width": 1280,
+            "height": 720
+          },
+          "source_video": "_tmp/_tmp-keyframes/lateral.mp4",
+          "image": "lateral-action.jpg",
+          "crop": null,
+          "width": 1336,
+          "height": 752,
+          "label": "侧平举至肩高",
+          "caption": "看手臂抬到与肩同高、肘微屈，肩不耸起。",
+          "sha256": "70889919ade8f12d96e5ca8efca46c2dc98743bdc9eea4e794c4203832abd51e",
+          "verification": "ffmpeg frame extraction; timestamp, pose, subtitles/overlays and crop visually checked; no generated imagery"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1tb411t7pL",
+      "slug": "triceps",
+      "name": "弹力带三头下压",
+      "author": "夏教练讲腿型",
+      "title": "弹力带三头下压，肱三头肌训练",
+      "times": [
+        83.5,
+        97
+      ],
+      "labels": [
+        "屈肘准备（约90°）",
+        "下压伸直"
+      ],
+      "cues": [
+        "看大臂贴紧体侧、肘在腰侧固定，小臂抬起约90°。",
+        "看小臂向下压直、肘位置不动，带从高位门锚拉直。"
+      ],
+      "note": "视频为高位门锚站姿下压，大臂贴体侧、只动小臂；两侧装饰边栏已裁掉，源视频仅 360p，可点大图查看。",
+      "frames": [
+        {
+          "url": "https://www.bilibili.com/video/BV1tb411t7pL/?t=83",
+          "title": "弹力带三头下压，肱三头肌训练",
+          "author": "夏教练讲腿型",
+          "time": 83.5,
+          "intrinsic": {
+            "width": 640,
+            "height": 360
+          },
+          "source_video": "_tmp/_tmp-keyframes/triceps.mp4",
+          "image": "triceps-start.jpg",
+          "crop": [
+            134,
+            0,
+            374,
+            360
+          ],
+          "width": 600,
+          "height": 578,
+          "label": "屈肘准备（约90°）",
+          "caption": "看大臂贴紧体侧、肘在腰侧固定，小臂抬起约90°。",
+          "sha256": "5a36c598230f42129b90d602aa9d07e8adb2f9dbc37fc4fea274aff6144b1eae",
+          "verification": "ffmpeg frame extraction; timestamp, pose, subtitles/overlays and crop visually checked; no generated imagery"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1tb411t7pL/?t=97",
+          "title": "弹力带三头下压，肱三头肌训练",
+          "author": "夏教练讲腿型",
+          "time": 97,
+          "intrinsic": {
+            "width": 640,
+            "height": 360
+          },
+          "source_video": "_tmp/_tmp-keyframes/triceps.mp4",
+          "image": "triceps-action.jpg",
+          "crop": [
+            134,
+            0,
+            374,
+            360
+          ],
+          "width": 600,
+          "height": 578,
+          "label": "下压伸直",
+          "caption": "看小臂向下压直、肘位置不动，带从高位门锚拉直。",
+          "sha256": "d0a49be63deab42b4410ee75e04624095d888530b518d4ecd63dabeee794238f",
+          "verification": "ffmpeg frame extraction; timestamp, pose, subtitles/overlays and crop visually checked; no generated imagery"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1Q34y1j79r",
+      "slug": "plank",
+      "name": "平板支撑",
+      "author": "Gandy__",
+      "title": "你真的做对平板支撑了吗？（保姆级教学）",
+      "times": [
+        220,
+        230
+      ],
+      "labels": [
+        "膝支撑摆位",
+        "完整平板保持"
+      ],
+      "cues": [
+        "看肘在肩正下方、前臂撑垫，膝支撑先把位置摆好。",
+        "看肩、髋、踝成一条直线，头放松看地面、不塌腰。"
+      ],
+      "note": "起始帧为膝支撑退阶摆位（课表允许从膝支撑或更短时间开始），第二帧为完整前臂平板支撑侧面；源视频 360p，清晰度一般。",
+      "frames": [
+        {
+          "url": "https://www.bilibili.com/video/BV1Q34y1j79r/?t=220",
+          "title": "你真的做对平板支撑了吗？（保姆级教学）",
+          "author": "Gandy__",
+          "time": 220,
+          "intrinsic": {
+            "width": 640,
+            "height": 360
+          },
+          "source_video": "_tmp/_tmp-keyframes/plank.mp4",
+          "image": "plank-start.jpg",
+          "crop": null,
+          "width": 1336,
+          "height": 752,
+          "label": "膝支撑摆位",
+          "caption": "看肘在肩正下方、前臂撑垫，膝支撑先把位置摆好。",
+          "sha256": "106e1ea15361f1bf2bfce014f63454f46d784d36c232e3cccf41a03c645840f0",
+          "verification": "ffmpeg frame extraction; timestamp, pose, subtitles/overlays and crop visually checked; no generated imagery"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1Q34y1j79r/?t=230",
+          "title": "你真的做对平板支撑了吗？（保姆级教学）",
+          "author": "Gandy__",
+          "time": 230,
+          "intrinsic": {
+            "width": 640,
+            "height": 360
+          },
+          "source_video": "_tmp/_tmp-keyframes/plank.mp4",
+          "image": "plank-action.jpg",
+          "crop": null,
+          "width": 1336,
+          "height": 752,
+          "label": "完整平板保持",
+          "caption": "看肩、髋、踝成一条直线，头放松看地面、不塌腰。",
+          "sha256": "e75eb55b78f9d3862dcf8e22628175d5749bb68a2f47861f45d80492fa31ba2e",
+          "verification": "ffmpeg frame extraction; timestamp, pose, subtitles/overlays and crop visually checked; no generated imagery"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1ZW4y1p7UK",
+      "slug": "pulldown",
+      "name": "弹力带高位下拉",
+      "author": "姚晓龙Mike",
+      "title": "居家背部训练~~弹力带高位下拉",
+      "times": [
+        63,
+        72
+      ],
+      "labels": [
+        "双手上举握带（起始）",
+        "下拉至肩/胸"
+      ],
+      "cues": [
+        "看高位挂点、双手握带柄上举，屈髋俯身但背保持平直。",
+        "看肘向下向体侧收、带柄拉到肩胸高度，躯干不后仰。"
+      ],
+      "note": "视频为站姿屈髋俯身的双边高位下拉；课表建议坐姿或跪姿，姿态不同但同为高位下拉。竖屏图片仅缩放至 355×632，保留原水印；源视频 360×640 偏低清。",
+      "frames": [
+        {
+          "url": "https://www.bilibili.com/video/BV1ZW4y1p7UK/?t=63",
+          "title": "居家背部训练~~弹力带高位下拉",
+          "author": "姚晓龙Mike",
+          "time": 63,
+          "intrinsic": {
+            "width": 360,
+            "height": 640
+          },
+          "source_video": "_tmp/_tmp-keyframes/pulldown.mp4",
+          "image": "pulldown-start.jpg",
+          "crop": null,
+          "width": 355,
+          "height": 632,
+          "label": "双手上举握带（起始）",
+          "caption": "看高位挂点、双手握带柄上举，屈髋俯身但背保持平直。",
+          "sha256": "c62276aec9223dab255a20ac30f82010c4ed270f64eb37928ebe1cff8c4b5da5",
+          "verification": "ffmpeg frame extraction; timestamp, pose, subtitles/overlays and crop visually checked; no generated imagery"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1ZW4y1p7UK/?t=72",
+          "title": "居家背部训练~~弹力带高位下拉",
+          "author": "姚晓龙Mike",
+          "time": 72,
+          "intrinsic": {
+            "width": 360,
+            "height": 640
+          },
+          "source_video": "_tmp/_tmp-keyframes/pulldown.mp4",
+          "image": "pulldown-action.jpg",
+          "crop": null,
+          "width": 355,
+          "height": 632,
+          "label": "下拉至肩/胸",
+          "caption": "看肘向下向体侧收、带柄拉到肩胸高度，躯干不后仰。",
+          "sha256": "fd1fc0f9755e65b7997338cfad16dfd7d874ed43278d4eba3eaec74b87db9a44",
+          "verification": "ffmpeg frame extraction; timestamp, pose, subtitles/overlays and crop visually checked; no generated imagery"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1is4y1k7Hd",
+      "slug": "curl",
+      "name": "弹力带弯举",
+      "author": "做一只努力练琴的柴柴",
+      "title": "弹力带弯举跟练（循环播放）",
+      "times": [
+        12.5,
+        15
+      ],
+      "labels": [
+        "手臂放下",
+        "屈肘抬起"
+      ],
+      "cues": [
+        "看双脚踩带、双手握带两端，手臂自然垂下。",
+        "看肘贴体侧，弯举至胸前顶峰并挤压 1 秒。"
+      ],
+      "note": "视频为双脚踩带、双手握两端的正面跟练段；36–45 秒为单臂退阶。已避开手肘前移的错误示范段。",
+      "frames": [
+        {
+          "url": "https://www.bilibili.com/video/BV1is4y1k7Hd/?t=12",
+          "title": "弹力带弯举跟练（循环播放）",
+          "author": "做一只努力练琴的柴柴",
+          "time": 12.5,
+          "intrinsic": {
+            "width": 1280,
+            "height": 640
+          },
+          "source_video": "_tmp/_tmp-keyframes/curl.mp4",
+          "image": "curl-start.jpg",
+          "crop": [
+            60,
+            25,
+            1049,
+            590
+          ],
+          "width": 1336,
+          "height": 752,
+          "label": "手臂放下",
+          "caption": "看双脚踩带、双手握带两端，手臂自然垂下。",
+          "sha256": "8bc852627d76e485515d91511fe96b16dd9f941c955b27c69d2c5fcb565d3471",
+          "verification": "ffmpeg frame extraction; timestamp, pose, subtitles/overlays and crop visually checked; no generated imagery"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1is4y1k7Hd/?t=15",
+          "title": "弹力带弯举跟练（循环播放）",
+          "author": "做一只努力练琴的柴柴",
+          "time": 15,
+          "intrinsic": {
+            "width": 1280,
+            "height": 640
+          },
+          "source_video": "_tmp/_tmp-keyframes/curl.mp4",
+          "image": "curl-action.jpg",
+          "crop": [
+            60,
+            25,
+            1049,
+            590
+          ],
+          "width": 1336,
+          "height": 752,
+          "label": "屈肘抬起",
+          "caption": "看肘贴体侧，弯举至胸前顶峰并挤压 1 秒。",
+          "sha256": "34ebfbcb346d476779c079c0cd7c010cf809c6e6f9354b46276c9cbe535bca27",
+          "verification": "ffmpeg frame extraction; timestamp, pose, subtitles/overlays and crop visually checked; no generated imagery"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1Bf4y1X72h",
+      "slug": "vacuum",
+      "name": "真空腹（原计划选学）",
+      "author": "欧阳春晓Aurora",
+      "title": "一个动作缩减腰围7cm /真空腹训练30天get完美腰臀比/马甲线速成",
+      "times": [
+        505,
+        510
+      ],
+      "labels": [
+        "站姿侧面 / 腹腔放松",
+        "收腹内凹"
+      ],
+      "cues": [
+        "看胸廓与腹部处于自然放松位置。",
+        "看肋骨上提、腹部向内收，肩颈不耸起。"
+      ],
+      "note": "选学动作：讲解视频不是 20 秒跟练；两帧取自约 8:25–8:30 的站姿侧面演示，左侧为原视频要点文字。视频未演示“保持浅呼吸”，有哮喘或屏气不适时先向专业人员确认。",
+      "frames": [
+        {
+          "url": "https://www.bilibili.com/video/BV1Bf4y1X72h/?t=505",
+          "title": "一个动作缩减腰围7cm /真空腹训练30天get完美腰臀比/马甲线速成",
+          "author": "欧阳春晓Aurora",
+          "time": 505,
+          "intrinsic": {
+            "width": 640,
+            "height": 360
+          },
+          "source_video": "_tmp/_tmp-keyframes/vacuum.mp4",
+          "image": "vacuum-start.jpg",
+          "crop": null,
+          "width": 1336,
+          "height": 752,
+          "label": "站姿侧面 / 腹腔放松",
+          "caption": "看胸廓与腹部处于自然放松位置。",
+          "sha256": "5c0e4c63f420a8719f240b730a9cd29693273b2b8311aca0c176465f332679f6",
+          "verification": "ffmpeg frame extraction; timestamp, pose, subtitles/overlays and crop visually checked; no generated imagery"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1Bf4y1X72h/?t=510",
+          "title": "一个动作缩减腰围7cm /真空腹训练30天get完美腰臀比/马甲线速成",
+          "author": "欧阳春晓Aurora",
+          "time": 510,
+          "intrinsic": {
+            "width": 640,
+            "height": 360
+          },
+          "source_video": "_tmp/_tmp-keyframes/vacuum.mp4",
+          "image": "vacuum-action.jpg",
+          "crop": null,
+          "width": 1336,
+          "height": 752,
+          "label": "收腹内凹",
+          "caption": "看肋骨上提、腹部向内收，肩颈不耸起。",
+          "sha256": "b425051da1ce20c5e560733f9f1a4b5bb6548c91f351b37a7b28ae5475611303",
+          "verification": "ffmpeg frame extraction; timestamp, pose, subtitles/overlays and crop visually checked; no generated imagery"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1Vr4y1Q7fg",
+      "slug": "sidewalk",
+      "name": "弹力带侧向行走（臀中肌）",
+      "author": "就叫方奥",
+      "title": "弹力带侧步走 Banded Side Walk ，深蹲练腿前最佳热身 ， 瞬间屁股充血，练臀吗？练腿吗 ？",
+      "times": [
+        25,
+        29.5
+      ],
+      "labels": [
+        "半蹲准备",
+        "向侧跨步"
+      ],
+      "cues": [
+        "看双脚分开、带子绷紧、屈膝半蹲，上身直立。",
+        "看一侧腿横向迈出时仍保持半蹲，膝盖不内扣。"
+      ],
+      "note": "视频带位在膝上方（大腿下段），课表写“绕脚踝上方”，阻力更长、更难，动作模式相同；已裁去多余背景。",
+      "frames": [
+        {
+          "url": "https://www.bilibili.com/video/BV1Vr4y1Q7fg/?t=25",
+          "title": "弹力带侧步走 Banded Side Walk ，深蹲练腿前最佳热身 ， 瞬间屁股充血，练臀吗？练腿吗 ？",
+          "author": "就叫方奥",
+          "time": 25,
+          "intrinsic": {
+            "width": 640,
+            "height": 360
+          },
+          "source_video": "_tmp/_tmp-keyframes/sidewalk.mp4",
+          "image": "sidewalk-start.jpg",
+          "crop": [
+            55,
+            22,
+            569,
+            320
+          ],
+          "width": 1336,
+          "height": 752,
+          "label": "半蹲准备",
+          "caption": "看双脚分开、带子绷紧、屈膝半蹲，上身直立。",
+          "sha256": "5ea350324329ffb384801207a733aea37893e30af21351ef21425376c075d5e6",
+          "verification": "ffmpeg frame extraction; timestamp, pose, subtitles/overlays and crop visually checked; no generated imagery"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1Vr4y1Q7fg/?t=29",
+          "title": "弹力带侧步走 Banded Side Walk ，深蹲练腿前最佳热身 ， 瞬间屁股充血，练臀吗？练腿吗 ？",
+          "author": "就叫方奥",
+          "time": 29.5,
+          "intrinsic": {
+            "width": 640,
+            "height": 360
+          },
+          "source_video": "_tmp/_tmp-keyframes/sidewalk.mp4",
+          "image": "sidewalk-action.jpg",
+          "crop": [
+            55,
+            22,
+            569,
+            320
+          ],
+          "width": 1336,
+          "height": 752,
+          "label": "向侧跨步",
+          "caption": "看一侧腿横向迈出时仍保持半蹲，膝盖不内扣。",
+          "sha256": "d6013e626bbc0e895b5069914f607558fdf197a40eedbebb1d5e96e3e8e0a98e",
+          "verification": "ffmpeg frame extraction; timestamp, pose, subtitles/overlays and crop visually checked; no generated imagery"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1ZLuxz6Eyk",
+      "slug": "calf",
+      "name": "提踵",
+      "author": "姿势跑法龙井教练",
+      "title": "一个随时随地都能练的力量——提踵训练，对跑者足踝力量很重要！",
+      "times": [
+        79,
+        81
+      ],
+      "labels": [
+        "脚跟下落",
+        "提踵抬起"
+      ],
+      "cues": [
+        "看双手扶墙，脚跟低于台阶边缘。",
+        "看踮起至最高点，膝直、躯干直立，不弹跳。"
+      ],
+      "note": "截图为“扶墙＋台阶边缘”进阶版；课表要求先在平地扶稳固物练，脚跟低于台阶的离心幅度待平衡稳定后再学。",
+      "frames": [
+        {
+          "url": "https://www.bilibili.com/video/BV1ZLuxz6Eyk/?t=79",
+          "title": "一个随时随地都能练的力量——提踵训练，对跑者足踝力量很重要！",
+          "author": "姿势跑法龙井教练",
+          "time": 79,
+          "intrinsic": {
+            "width": 720,
+            "height": 1280
+          },
+          "source_video": "_tmp/_tmp-keyframes/calf.mp4",
+          "image": "calf-start.jpg",
+          "crop": [
+            60,
+            250,
+            562,
+            1000
+          ],
+          "width": 355,
+          "height": 632,
+          "label": "脚跟下落",
+          "caption": "看双手扶墙，脚跟低于台阶边缘。",
+          "sha256": "1ca3db8989a7f6a56f62ed878f5144b91041657c7bed0349d987adff2a901a02",
+          "verification": "ffmpeg frame extraction; timestamp, pose, subtitles/overlays and crop visually checked; no generated imagery"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1ZLuxz6Eyk/?t=81",
+          "title": "一个随时随地都能练的力量——提踵训练，对跑者足踝力量很重要！",
+          "author": "姿势跑法龙井教练",
+          "time": 81,
+          "intrinsic": {
+            "width": 720,
+            "height": 1280
+          },
+          "source_video": "_tmp/_tmp-keyframes/calf.mp4",
+          "image": "calf-action.jpg",
+          "crop": [
+            60,
+            250,
+            562,
+            1000
+          ],
+          "width": 355,
+          "height": 632,
+          "label": "提踵抬起",
+          "caption": "看踮起至最高点，膝直、躯干直立，不弹跳。",
+          "sha256": "a04389a2a13977abf6e799ccf2f3d1a2e080677418c6c47332fd745f43a2e1c6",
+          "verification": "ffmpeg frame extraction; timestamp, pose, subtitles/overlays and crop visually checked; no generated imagery"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1C8AfeMEwT",
+      "slug": "crunch",
+      "name": "卷腹",
+      "author": "点润体能训练",
+      "title": "仰卧卷腹的技巧",
+      "times": [
+        21,
+        22
+      ],
+      "labels": [
+        "仰卧起始",
+        "卷起约30°"
+      ],
+      "cues": [
+        "看下背贴地、屈膝踩地、肩胛在垫上。",
+        "看腹肌把肩胛卷离地约30°（画面红线标示），腰不离地。"
+      ],
+      "note": "视频为教学示范，示范者双手放体侧扶地，与课表“轻扶耳侧”手位不同；动作幅度按个人可控、不拉扯颈部，慢起慢落。",
+      "frames": [
+        {
+          "url": "https://www.bilibili.com/video/BV1C8AfeMEwT/?t=21",
+          "title": "仰卧卷腹的技巧",
+          "author": "点润体能训练",
+          "time": 21,
+          "intrinsic": {
+            "width": 1280,
+            "height": 720
+          },
+          "source_video": "_tmp/_tmp-keyframes/crunch2.mp4",
+          "image": "crunch-start.jpg",
+          "crop": [
+            80,
+            45,
+            1120,
+            630
+          ],
+          "width": 1336,
+          "height": 752,
+          "label": "仰卧起始",
+          "caption": "看下背贴地、屈膝踩地、肩胛在垫上。",
+          "sha256": "bece534355bd8248e2981612e4218650b48579c4ff687dc5b19f4b2c63d8a78f",
+          "verification": "ffmpeg frame extraction; timestamp, pose, subtitles/overlays and crop visually checked; no generated imagery"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1C8AfeMEwT/?t=22",
+          "title": "仰卧卷腹的技巧",
+          "author": "点润体能训练",
+          "time": 22,
+          "intrinsic": {
+            "width": 1280,
+            "height": 720
+          },
+          "source_video": "_tmp/_tmp-keyframes/crunch2.mp4",
+          "image": "crunch-action.jpg",
+          "crop": [
+            80,
+            45,
+            1120,
+            630
+          ],
+          "width": 1336,
+          "height": 752,
+          "label": "卷起约30°",
+          "caption": "看腹肌把肩胛卷离地约30°（画面红线标示），腰不离地。",
+          "sha256": "ad1c0332c1dff4b436069c515f645af98928775dc075a7e5580dbec403f96600",
+          "verification": "ffmpeg frame extraction; timestamp, pose, subtitles/overlays and crop visually checked; no generated imagery"
+        }
+      ]
+    },
+    {
+      "bvid": "BV18R4y1e7VP",
+      "slug": "legraise",
+      "name": "仰卧举腿",
+      "author": "-小叮当当-",
+      "title": "仰卧举腿教学",
+      "times": [
+        18,
+        34
+      ],
+      "labels": [
+        "仰卧准备",
+        "举腿向上"
+      ],
+      "cues": [
+        "看仰卧、双手放体侧，双腿伸直接近垫面，肩胛与腰部贴地。",
+        "看腹部持续发力抬腿，肩胛和腰背不离地。"
+      ],
+      "note": "视频为直腿进阶版；课表要求“双腿先屈膝”退阶起步。腰背失控或腰酸时屈膝或缩小幅度。",
+      "frames": [
+        {
+          "url": "https://www.bilibili.com/video/BV18R4y1e7VP/?t=18",
+          "title": "仰卧举腿教学",
+          "author": "-小叮当当-",
+          "time": 18,
+          "intrinsic": {
+            "width": 640,
+            "height": 360
+          },
+          "source_video": "_tmp/_tmp-keyframes/legraise.mp4",
+          "image": "legraise-start.jpg",
+          "crop": null,
+          "width": 1336,
+          "height": 752,
+          "label": "仰卧准备",
+          "caption": "看仰卧、双手放体侧，双腿伸直接近垫面，肩胛与腰部贴地。",
+          "sha256": "2d140133c420fe6d92170282b5e5e92a33656d64f8ceade958640184d19409fa",
+          "verification": "ffmpeg frame extraction; timestamp, pose, subtitles/overlays and crop visually checked; no generated imagery"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV18R4y1e7VP/?t=34",
+          "title": "仰卧举腿教学",
+          "author": "-小叮当当-",
+          "time": 34,
+          "intrinsic": {
+            "width": 640,
+            "height": 360
+          },
+          "source_video": "_tmp/_tmp-keyframes/legraise.mp4",
+          "image": "legraise-action.jpg",
+          "crop": null,
+          "width": 1336,
+          "height": 752,
+          "label": "举腿向上",
+          "caption": "看腹部持续发力抬腿，肩胛和腰背不离地。",
+          "sha256": "049d6d2753070bc7fd9b88bb4992948c60571717227e6de3b1142834ca98410b",
+          "verification": "ffmpeg frame extraction; timestamp, pose, subtitles/overlays and crop visually checked; no generated imagery"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1ne411W7MV",
+      "slug": "birddog",
+      "name": "鸟狗式",
+      "author": "爽总是熬夜",
+      "title": "如何做鸟狗式 史上最全教程【科学康复】",
+      "times": [
+        32,
+        72
+      ],
+      "labels": [
+        "四点跪姿",
+        "对侧手脚伸展"
+      ],
+      "cues": [
+        "看手在肩正下方、膝在髋正下方，脚尖点地、背平不塌。",
+        "看对侧手脚同时伸至与躯干接近一条线，骨盆不晃不转。"
+      ],
+      "note": "视频为讲解版，带中文引线标注；源视频 360p。伸多高不重要，以骨盆不旋转、躯干稳定为准。",
+      "frames": [
+        {
+          "url": "https://www.bilibili.com/video/BV1ne411W7MV/?t=32",
+          "title": "如何做鸟狗式 史上最全教程【科学康复】",
+          "author": "爽总是熬夜",
+          "time": 32,
+          "intrinsic": {
+            "width": 640,
+            "height": 360
+          },
+          "source_video": "_tmp/_tmp-keyframes/birddog.mp4",
+          "image": "birddog-start.jpg",
+          "crop": null,
+          "width": 1336,
+          "height": 752,
+          "label": "四点跪姿",
+          "caption": "看手在肩正下方、膝在髋正下方，脚尖点地、背平不塌。",
+          "sha256": "78187c0ce3b737dd63ad8679b77e2ef48634a46ac3bf90b742529b337a9af91b",
+          "verification": "ffmpeg frame extraction; timestamp, pose, subtitles/overlays and crop visually checked; no generated imagery"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1ne411W7MV/?t=72",
+          "title": "如何做鸟狗式 史上最全教程【科学康复】",
+          "author": "爽总是熬夜",
+          "time": 72,
+          "intrinsic": {
+            "width": 640,
+            "height": 360
+          },
+          "source_video": "_tmp/_tmp-keyframes/birddog.mp4",
+          "image": "birddog-action.jpg",
+          "crop": null,
+          "width": 1336,
+          "height": 752,
+          "label": "对侧手脚伸展",
+          "caption": "看对侧手脚同时伸至与躯干接近一条线，骨盆不晃不转。",
+          "sha256": "c3edbda1165785d8004e568951571a9b4bac1262dd926ea67be12b87d180ac38",
+          "verification": "ffmpeg frame extraction; timestamp, pose, subtitles/overlays and crop visually checked; no generated imagery"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1AF411i7yq",
+      "slug": "twist",
+      "name": "俄罗斯转体",
+      "author": "Rockywu健美圈",
+      "title": "腹部训练：俄罗斯转体，练腹肌的好动作",
+      "times": [
+        10,
+        9
+      ],
+      "labels": [
+        "坐姿准备",
+        "转向一侧"
+      ],
+      "cues": [
+        "看屈膝、脚跟着地、躯干后倾，双手在胸前相扣。",
+        "看双手相扣随躯干转向一侧，小幅慢速、不甩手。"
+      ],
+      "note": "视频为俯拍教学，示范者后倾幅度较大、双腿前伸脚跟着地；课表建议双脚着地、轻微后倾、小幅慢速。画面含赤膊与水印；有腰部不适时跳过。",
+      "frames": [
+        {
+          "url": "https://www.bilibili.com/video/BV1AF411i7yq/?t=10",
+          "title": "腹部训练：俄罗斯转体，练腹肌的好动作",
+          "author": "Rockywu健美圈",
+          "time": 10,
+          "intrinsic": {
+            "width": 634,
+            "height": 360
+          },
+          "source_video": "_tmp/_tmp-keyframes/twist.mp4",
+          "image": "twist-start.jpg",
+          "crop": [
+            0,
+            1,
+            634,
+            357
+          ],
+          "width": 1336,
+          "height": 752,
+          "label": "坐姿准备",
+          "caption": "看屈膝、脚跟着地、躯干后倾，双手在胸前相扣。",
+          "sha256": "87a82928271760c8ce5c189d2a1e5742f4f8044e36bf67844b7cdda99190a756",
+          "verification": "ffmpeg frame extraction; timestamp, pose, subtitles/overlays and crop visually checked; no generated imagery"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1AF411i7yq/?t=9",
+          "title": "腹部训练：俄罗斯转体，练腹肌的好动作",
+          "author": "Rockywu健美圈",
+          "time": 9,
+          "intrinsic": {
+            "width": 634,
+            "height": 360
+          },
+          "source_video": "_tmp/_tmp-keyframes/twist.mp4",
+          "image": "twist-action.jpg",
+          "crop": [
+            0,
+            1,
+            634,
+            357
+          ],
+          "width": 1336,
+          "height": 752,
+          "label": "转向一侧",
+          "caption": "看双手相扣随躯干转向一侧，小幅慢速、不甩手。",
+          "sha256": "4cb44f1afd22d536263490aa3e6d326417ce4e48e500cc8ca52a2b4cc98b9b15",
+          "verification": "ffmpeg frame extraction; timestamp, pose, subtitles/overlays and crop visually checked; no generated imagery"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1jUe3ezERT",
+      "slug": "lunge",
+      "name": "交替箭步蹲",
+      "author": "爱健身的体育老师",
+      "title": "突击减脂动作向前交替箭步蹲",
+      "times": [
+        24,
+        26
+      ],
+      "labels": [
+        "站姿准备",
+        "向前箭步蹲"
+      ],
+      "cues": [
+        "看直立站好、双手在胸前，准备向前迈步。",
+        "看前腿屈髋屈膝约90°、后膝下沉，躯干直立。"
+      ],
+      "note": "视频只演示向前交替迈步、无器械；课表允许向前或向后迈步，必要时扶稳固物。",
+      "frames": [
+        {
+          "url": "https://www.bilibili.com/video/BV1jUe3ezERT/?t=24",
+          "title": "突击减脂动作向前交替箭步蹲",
+          "author": "爱健身的体育老师",
+          "time": 24,
+          "intrinsic": {
+            "width": 1280,
+            "height": 720
+          },
+          "source_video": "_tmp/_tmp-keyframes/lunge.mp4",
+          "image": "lunge-start.jpg",
+          "crop": null,
+          "width": 1336,
+          "height": 752,
+          "label": "站姿准备",
+          "caption": "看直立站好、双手在胸前，准备向前迈步。",
+          "sha256": "a24d7e063a827f1ae7f13853eeef83d6c2198afcc558766bdfb3aea276e3b2c7",
+          "verification": "ffmpeg frame extraction; timestamp, pose, subtitles/overlays and crop visually checked; no generated imagery"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1jUe3ezERT/?t=26",
+          "title": "突击减脂动作向前交替箭步蹲",
+          "author": "爱健身的体育老师",
+          "time": 26,
+          "intrinsic": {
+            "width": 1280,
+            "height": 720
+          },
+          "source_video": "_tmp/_tmp-keyframes/lunge.mp4",
+          "image": "lunge-action.jpg",
+          "crop": null,
+          "width": 1336,
+          "height": 752,
+          "label": "向前箭步蹲",
+          "caption": "看前腿屈髋屈膝约90°、后膝下沉，躯干直立。",
+          "sha256": "c803bcfb038b9547f67f4c3e38662e4fc673414998f6c2d61648e3c8c9f60c0c",
+          "verification": "ffmpeg frame extraction; timestamp, pose, subtitles/overlays and crop visually checked; no generated imagery"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1iUe3ezEsP",
+      "slug": "climber",
+      "name": "登山者",
+      "author": "爱健身的体育老师",
+      "title": "突击减脂动作俯身慢速登山",
+      "times": [
+        38,
+        40
+      ],
+      "labels": [
+        "高平板",
+        "收膝向前"
+      ],
+      "cues": [
+        "看双手在肩下撑地，从头到脚一条直线。",
+        "看一膝慢慢向胸前收起，肩在手上方、髋不塌不撅。"
+      ],
+      "note": "视频为慢速登山示范、无器械；课表要求从慢速交替踏步学起，不追求冲刺。",
+      "frames": [
+        {
+          "url": "https://www.bilibili.com/video/BV1iUe3ezEsP/?t=38",
+          "title": "突击减脂动作俯身慢速登山",
+          "author": "爱健身的体育老师",
+          "time": 38,
+          "intrinsic": {
+            "width": 1280,
+            "height": 720
+          },
+          "source_video": "_tmp/_tmp-keyframes/climber.mp4",
+          "image": "climber-start.jpg",
+          "crop": null,
+          "width": 1336,
+          "height": 752,
+          "label": "高平板",
+          "caption": "看双手在肩下撑地，从头到脚一条直线。",
+          "sha256": "2baa353ef7482665bccf8c038e182603a1c0334b9d445c79f0f9541868711cb5",
+          "verification": "ffmpeg frame extraction; timestamp, pose, subtitles/overlays and crop visually checked; no generated imagery"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1iUe3ezEsP/?t=40",
+          "title": "突击减脂动作俯身慢速登山",
+          "author": "爱健身的体育老师",
+          "time": 40,
+          "intrinsic": {
+            "width": 1280,
+            "height": 720
+          },
+          "source_video": "_tmp/_tmp-keyframes/climber.mp4",
+          "image": "climber-action.jpg",
+          "crop": null,
+          "width": 1336,
+          "height": 752,
+          "label": "收膝向前",
+          "caption": "看一膝慢慢向胸前收起，肩在手上方、髋不塌不撅。",
+          "sha256": "51790647782986d1da1ae400f53972f0184a3b09dfa2395939ae2c346b27ac69",
+          "verification": "ffmpeg frame extraction; timestamp, pose, subtitles/overlays and crop visually checked; no generated imagery"
+        }
+      ]
+    },
+    {
+      "bvid": "BV11J4m1u7R3",
+      "slug": "highknees",
+      "name": "原地高抬腿",
+      "author": "阿娇教练-青浪跑步",
+      "title": "六步教你正确高抬腿！",
+      "times": [
+        13,
+        23
+      ],
+      "labels": [
+        "原地站立",
+        "抬腿至髋高"
+      ],
+      "cues": [
+        "看身体直立、前脚掌支撑，原地踏步准备。",
+        "看一腿抬至大腿接近水平，躯干直立不后仰。"
+      ],
+      "note": "视频为跑道高抬腿跑（有腾空和摆臂）；课表要求低冲击原地抬膝踏步起步，姿势可对照，不追求速度与腾空。",
+      "frames": [
+        {
+          "url": "https://www.bilibili.com/video/BV11J4m1u7R3/?t=13",
+          "title": "六步教你正确高抬腿！",
+          "author": "阿娇教练-青浪跑步",
+          "time": 13,
+          "intrinsic": {
+            "width": 720,
+            "height": 1280
+          },
+          "source_video": "_tmp/_tmp-keyframes/highknees.mp4",
+          "image": "highknees-start.jpg",
+          "crop": null,
+          "width": 355,
+          "height": 632,
+          "label": "原地站立",
+          "caption": "看身体直立、前脚掌支撑，原地踏步准备。",
+          "sha256": "591a1fa75a9cdcfd2f78d7d5545befc37f7e6c35c49113fd32f3dc32ff348f1c",
+          "verification": "ffmpeg frame extraction; timestamp, pose, subtitles/overlays and crop visually checked; no generated imagery"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV11J4m1u7R3/?t=23",
+          "title": "六步教你正确高抬腿！",
+          "author": "阿娇教练-青浪跑步",
+          "time": 23,
+          "intrinsic": {
+            "width": 720,
+            "height": 1280
+          },
+          "source_video": "_tmp/_tmp-keyframes/highknees.mp4",
+          "image": "highknees-action.jpg",
+          "crop": null,
+          "width": 355,
+          "height": 632,
+          "label": "抬腿至髋高",
+          "caption": "看一腿抬至大腿接近水平，躯干直立不后仰。",
+          "sha256": "0f3985829c8b3404d14c1f25bb6b2d199026322f4d6f9ac07485a6e7c110ba1e",
+          "verification": "ffmpeg frame extraction; timestamp, pose, subtitles/overlays and crop visually checked; no generated imagery"
+        }
+      ]
+    }
+  ],
+  "updated_date": "2026-12-20"
+}

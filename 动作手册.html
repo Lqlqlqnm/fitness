@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>家庭健身 · 动作手册</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; background:#f5f6f8; color:#222; line-height:1.6; padding-bottom:60px; }
+  header { background:#1a1f2e; color:#fff; padding:20px 16px; }
+  header h1 { font-size:20px; }
+  header p { font-size:13px; color:#aab; margin-top:6px; }
+  nav { position:sticky; top:0; background:#fff; border-bottom:1px solid #e3e5e9; padding:8px 10px; display:flex; gap:8px; overflow-x:auto; z-index:9; }
+  nav a { flex-shrink:0; font-size:13px; color:#345; text-decoration:none; background:#eef1f5; padding:6px 12px; border-radius:16px; }
+  section { max-width:720px; margin:0 auto; padding:0 12px; }
+  h2.day { font-size:17px; margin:26px 4px 4px; color:#1a1f2e; }
+  .day-note { font-size:13px; color:#667; margin:0 4px 12px; }
+  .card { background:#fff; border-radius:12px; padding:14px; margin:12px 0; box-shadow:0 1px 3px rgba(0,0,0,.06); }
+  .card-top { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+  .card h3 { font-size:16px; }
+  .badge { font-size:11px; padding:2px 8px; border-radius:10px; }
+  .b-core { background:#ffe9c8; color:#8a5a00; }
+  .b-later { background:#e3e8ef; color:#556; }
+  .target { font-size:12px; color:#2a7; background:#e8f7f0; padding:2px 8px; border-radius:10px; }
+  .meta { font-size:13px; color:#556; margin:6px 0 2px; }
+  ul.cues { font-size:13.5px; margin:6px 0 6px 18px; }
+  ul.cues li { margin:2px 0; }
+  .err { background:#fff2f0; border-radius:8px; padding:8px 10px; font-size:13px; margin-top:8px; }
+  .err b { color:#c33; }
+  .check { background:#eef6ff; border-radius:8px; padding:8px 10px; font-size:13px; margin-top:8px; }
+  .check b { color:#246; }
+  .video-box { margin-top:10px; }
+  .video-btn { width:100%; background:#1a1f2e; color:#fff; border:none; border-radius:8px; padding:11px; font-size:14px; cursor:pointer; }
+  .video-btn:active { background:#31405e; }
+  iframe { width:100%; aspect-ratio:16/9; border:none; border-radius:8px; }
+  .app-link { display:block; font-size:12.5px; color:#2a7; margin-top:6px; text-decoration:none; }
+  .alt { font-size:12.5px; color:#667; margin-top:4px; }
+  .alt a { color:#246; }
+  .tips { background:#fffbe8; border-radius:10px; padding:12px 14px; font-size:13.5px; margin:12px 4px; }
+  .tips b { color:#8a5a00; }
+  .v-actions { display:flex; gap:8px; flex-wrap:wrap; margin-top:10px; }
+  .v-actions .video-btn { flex:1; min-width:130px; }
+  .video-btn.demo { background:#2a7a5e; }
+  .video-btn.chap { flex:0 1 auto; min-width:0; background:#eef2f7; color:#345; font-size:12px; padding:6px 10px; }
+  .video-btn.chap:active { background:#dde5ee; }
+  .video-btn.demo:active { background:#3d9c78; }
+  .close-btn { width:100%; margin-top:6px; background:#e3e8ef; color:#345; border:none; border-radius:8px; padding:8px; font-size:13px; cursor:pointer; }
+  #collapse-all { position:fixed; right:14px; bottom:18px; z-index:20; background:#1a1f2e; color:#fff; border:none; border-radius:22px; padding:10px 18px; font-size:13px; cursor:pointer; box-shadow:0 2px 8px rgba(0,0,0,.25); }
+  .keyframes { margin:12px 0; padding:12px; border:1px solid #e3e8ef; border-radius:10px; background:#f7f9fb; }
+  .keyframes-title { font-size:13px; font-weight:600; margin-bottom:8px; }
+  .keyframes-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+  .keyframes figure { min-width:0; }
+  .keyframes figure > a { display:block; border-radius:7px; overflow:hidden; }
+  .keyframes a:focus-visible { outline:3px solid #247355; outline-offset:3px; }
+  .keyframes img { display:block; width:100%; height:auto; border-radius:7px; background:#e3e8ef; }
+  .keyframes figcaption { margin-top:6px; font-size:12px; color:#345; }
+  .keyframes figcaption strong { display:block; font-size:13px; color:#1a1f2e; }
+  .keyframes-source { margin-top:10px; font-size:12px; color:#667; overflow-wrap:anywhere; }
+  .keyframes-source a { color:#236d53; text-underline-offset:3px; }
+  .keyframes-note { margin-top:8px; padding:8px 10px; border-radius:7px; background:#fff5de; color:#705019; font-size:12px; }
+  @media(max-width:560px) { .keyframes-grid { grid-template-columns:1fr; } .keyframes { padding:10px; } }
+  .image-viewer { position:fixed; inset:0; width:100%; height:100%; max-width:none; max-height:none; margin:0; border:0; padding:16px; background:transparent; color:#fff; overflow:hidden; }
+  .image-viewer::backdrop { background:rgba(10,14,22,.92); }
+  .image-viewer[open] { display:flex; flex-direction:column; align-items:center; gap:12px; }
+  .image-viewer-bar { width:100%; display:flex; justify-content:space-between; align-items:center; gap:12px; flex-shrink:0; }
+  .image-viewer h2 { font-size:15px; }
+  .image-viewer-close { flex-shrink:0; min-width:88px; min-height:44px; border:1px solid #fff; border-radius:24px; padding:8px 16px; color:#222; background:#fff; font-size:15px; cursor:pointer; }
+  .image-viewer-close:focus-visible { outline:3px solid #6edab1; outline-offset:3px; }
+  .image-viewer-figure { flex:1; min-height:0; width:100%; display:flex; flex-direction:column; align-items:center; gap:10px; pointer-events:none; }
+  .image-viewer img { display:block; min-height:0; max-width:100%; max-height:100%; flex:1; object-fit:contain; pointer-events:auto; }
+  .image-viewer figcaption { flex-shrink:0; max-width:900px; font-size:13px; text-align:center; overflow-wrap:anywhere; pointer-events:auto; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>家庭健身 · 动作手册</h1>
+  <p>练前复习要点 → 完整视频学动作 → 录像辅助观察；静态图或AI不能诊断伤病或保证动态安全</p>
+</header>
+
+<nav>
+  <a href="index.html">← 每日健身日程</a>
+  <a href="#base">基础篇</a><a href="#mon">周一·推</a><a href="#tue">周二·拉</a>
+  <a href="#wed">周三·有氧</a><a href="#thu">周四·腿臀</a><a href="#sat">周六·核心</a>
+</nav>
+
+<section>
+  <div class="tips">
+    <b><a href="index.html">新版统一入口：每日健身日程 →</a></b><br>这里保留原卡片与视频；每日安排、饮食、热身、拉伸和记录请用统一入口。部分自检与固定方式表述已校正；阶段尚需本人确认，酸痛不是动作正确的证明。<br><b>使用规则</b>：🟠=第 1-2 周重启阶段就要学的动作；⚪=第 3 周起。<b>黑按钮</b>=完整讲解（第一次学务必看完）；<b>绿按钮</b>=示范段直达（自动从标准示范处开始播，复习用）；6 个易错动作卡片顶部已加入真实视频双图，标注阶段、时间点与版本差异，点击图片可放大。静态图供复习，不替代完整动态示范。视频看完点「✕ 收起视频」或右下角「全部收起」复原。视频需联网；弹力带固定方式见基础篇第一个视频。
+  </div>
+</section>
+
+<!-- ================= 基础篇 ================= -->
+<section id="base">
+  <h2 class="day">基础篇 · 先看这个</h2>
+  <p class="day-note">弹力带怎么固定、谭成义本人居家跟练、弹力带总合集</p>
+
+  <div class="card">
+    <div class="card-top"><h3>弹力带固定到门上的方法</h3><span class="badge b-core">🟠 必学</span></div>
+    <ul class="cues">
+      <li>按弹力带和门锚厂商说明选择门、受力方向与固定点；先检查裂纹、磨损、接头和门锁。</li>
+      <li>确保门不会朝自己方向被拉开，清空回弹路径；轻拉确认稳固后再渐进加力。</li>
+      <li>没有可靠锚点就跳过需要高位/水平固定的动作；踩带不能一概替代门锚。</li>
+    </ul>
+    <div class="video-box"><button class="video-btn" data-bvid="BV1Ba411q71c">▶ 加载视频：弹力带锚点固定（姚晓龙Mike · 4分钟）</button></div>
+    <a class="app-link" href="https://www.bilibili.com/video/BV1Ba411q71c" target="_blank">在 B 站 App 打开 ↗</a>
+  </div>
+
+  <div class="card">
+    <div class="card-top"><h3>谭成义 · 居家跟练第一期（全身）</h3><span class="badge b-core">🟠 参考</span></div>
+    <p class="meta">整体感受"居家训练该是什么节奏"，20 分钟完整跟练</p>
+    <div class="video-box"><button class="video-btn" data-bvid="BV1MvwxzGEio">▶ 加载视频：居家跟练第一期（谭成义 · 20分钟）</button></div>
+    <a class="app-link" href="https://www.bilibili.com/video/BV1MvwxzGEio" target="_blank">在 B 站 App 打开 ↗</a>
+  </div>
+
+  <div class="card">
+    <div class="card-top"><h3>谭成义 · 居下肢 / 居家背二头 跟练</h3><span class="badge b-later">⚪ 参考</span></div>
+    <p class="meta">左：居家下肢（15min）；右：居家背+二头（19min）。动作选择和本课表思路一致</p>
+    <div class="video-box" style="display:flex; gap:8px; flex-wrap:wrap;">
+      <div style="flex:1; min-width:260px;"><button class="video-btn" data-bvid="BV1LbcWzyE64">▶ 下肢</button></div>
+      <div style="flex:1; min-width:260px;"><button class="video-btn" data-bvid="BV1oEwZzVEP4">▶ 背+二头</button></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-top"><h3>弹力带 26 个动作合集（备用）</h3><span class="badge b-later">⚪ 查询</span></div>
+    <p class="meta">想换动作/加花样时翻这本"字典"</p>
+    <div class="video-box"><button class="video-btn" data-bvid="BV1zE411n7R2">▶ 加载视频：FitMen六六 · 弹力带教程合集（19分钟）</button></div>
+    <a class="app-link" href="https://www.bilibili.com/video/BV1zE411n7R2" target="_blank">在 B 站 App 打开 ↗</a>
+  </div>
+</section>
+
+<!-- ================= 周一 推 ================= -->
+<section id="mon">
+  <h2 class="day">周一 · 推（胸肩三头）</h2>
+  <p class="day-note">弹力带俯卧撑 4×8-12 ｜ 肩推 4×10-12 ｜ 侧平举 3×12-15 ｜ 三头下压 3×12-15 ｜ 平板 3×40-60s</p>
+
+  <div class="card">
+    <div class="card-top"><h3>俯卧撑（先解锁标准版）</h3><span class="target">4×8-12</span><span class="badge b-core">🟠 第1-2周</span></div>
+    <ul class="cues">
+      <li>双手略宽于肩，头、躯干、髋保持稳定，先学自重版本。</li>
+      <li>肘与躯干保留自然夹角，下降到能控制且无痛的幅度；推起不塌腰。</li>
+      <li>做不了就双手撑稳固高台做上斜版；能稳定完成后再考虑原课表弹力带版。</li>
+    </ul>
+    <div class="err"><b>常见错误：</b>塌腰、耸肩、头先探地、超过可控制幅度。</div>
+    <div class="check"><b>自检：</b>侧面录像检查身体是否整体升降、腰是否过伸；不以固定离地距离判定每个人。</div>
+    <div class="video-box"><button class="video-btn" data-bvid="BV1p3411t7y8">▶ 加载视频：力量弱如何从 0 解锁俯卧撑（7分钟）</button></div>
+    <a class="app-link" href="https://www.bilibili.com/video/BV1p3411t7y8" target="_blank">在 B 站 App 打开 ↗</a>
+    <p class="alt">进阶后弹力带负重版：<a href="https://www.bilibili.com/video/BV1rv41167VS" target="_blank">BV1rv41167VS 戴夫健身</a>（带绕背压肩下）</p>
+  </div>
+
+  <div class="card">
+    <div class="card-top"><h3>弹力带肩推（踩带）</h3><span class="target">4×10-12</span><span class="badge b-core">🟠 第1-2周</span></div>
+    <ul class="cues">
+      <li>按所用带型说明踩稳、握紧，从肩侧缓慢推起。</li>
+      <li>肋骨与骨盆保持稳定，不靠腰后仰借力，使用无痛可控幅度。</li>
+      <li>阻力取决于带型、有效长度和伸长；记录踩点与握点，不用“站宽必变轻”判断。</li>
+    </ul>
+    <div class="err"><b>常见错误：</b>腰反弓成"挺肚子推"、耸肩代偿、推起时身体后仰借力</div>
+    <div class="check"><b>自检：</b>侧面看推起时躯干是否明显后仰；不能控制就降低阻力或幅度。</div>
+    <div class="video-box"><button class="video-btn" data-bvid="BV1Lb411t7G1">▶ 加载视频：弹力带肩部推举（6分钟）</button></div>
+    <a class="app-link" href="https://www.bilibili.com/video/BV1Lb411t7G1" target="_blank">在 B 站 App 打开 ↗</a>
+  </div>
+
+  <div class="card">
+    <div class="card-top"><h3>弹力带侧平举</h3><span class="target">3×12-15</span><span class="badge b-later">⚪ 第3周起</span></div>
+    <ul class="cues">
+      <li>准备：脚踩带一端，手握另一端，肘微屈固定</li>
+      <li>从体侧抬起至与肩平，想象"肘带手走"，顶峰停半秒</li>
+      <li>慢放 2-3 秒，下落是训练的一半</li>
+    </ul>
+    <div class="err"><b>常见错误：</b>耸肩（斜方肌代偿）、用手甩惯性、抬过肩太多</div>
+    <div class="check"><b>自检：</b>录像看是否耸肩或甩动，能否慢慢放下；酸胀仅作辅助感受，不是正确性的证明。</div>
+    <div class="video-box"><button class="video-btn" data-bvid="BV19r421x7sX">▶ 加载视频：弹力带侧平举示范（1分钟）</button></div>
+    <a class="app-link" href="https://www.bilibili.com/video/BV19r421x7sX" target="_blank">在 B 站 App 打开 ↗</a>
+  </div>
+
+  <div class="card">
+    <div class="card-top"><h3>弹力带三头下压</h3><span class="target">3×12-15</span><span class="badge b-later">⚪ 第3周起</span></div>
+    <ul class="cues">
+      <li>准备：门锚挂高位，大臂贴紧体侧并锁死</li>
+      <li>只动小臂，从约 90° 下压到手臂伸直，顶峰挤压 1 秒</li>
+      <li>回放控制 2 秒，不让带子把小臂甩回去</li>
+    </ul>
+    <div class="err"><b>常见错误：</b>大臂跟着摆动（变成胸肩发力）、身体前倾借力、手腕下压过度</div>
+    <div class="check"><b>自检：</b>镜子侧面看——全程只有小臂在动，肘的位置不动</div>
+    <div class="video-box"><button class="video-btn" data-bvid="BV1pE411v7JD">▶ 加载视频：弹力绳肱三头肌训练（1分钟）</button></div>
+    <a class="app-link" href="https://www.bilibili.com/video/BV1pE411v7JD" target="_blank">在 B 站 App 打开 ↗</a>
+  </div>
+
+  <div class="card">
+    <div class="card-top"><h3>平板支撑</h3><span class="target">3×40-60s</span><span class="badge b-core">🟠 第1-2周</span></div>
+    <ul class="cues">
+      <li>肘在肩附近，前臂支撑，躯干和髋保持稳定。</li>
+      <li>持续呼吸，不要屏气或拼时长；失去姿势控制就结束这一组。</li>
+      <li>原目标40–60秒仅作参考，可从更短时间或膝支撑开始。</li>
+    </ul>
+    <div class="err"><b>常见错误：</b>塌腰、撅臀、抬头看前方（脖子应放松看地面）、憋气</div>
+    <div class="check"><b>自检：</b>腰部疼痛或压迫感时停止；侧面录像观察腰髋是否随疲劳下沉。</div>
+    <div class="video-box"><button class="video-btn" data-bvid="BV1Q34y1j79r">▶ 加载视频：平板支撑保姆级教学（4分钟）</button></div>
+    <a class="app-link" href="https://www.bilibili.com/video/BV1Q34y1j79r" target="_blank">在 B 站 App 打开 ↗</a>
+  </div>
+</section>
+
+<!-- ================= 周二 拉 ================= -->
+<section id="tue">
+  <h2 class="day">周二 · 拉（背二头）</h2>
+  <p class="day-note">划船 4×10-12 ｜ 高位下拉 4×10-12 ｜ 面拉 3×15 ｜ 弯举 3×12-15 ｜ 死虫式 3×10/侧</p>
+
+  <div class="card">
+    <div class="card-top"><h3>弹力带划船（门锚低位）</h3><span class="target">4×10-12</span><span class="badge b-core">🟠 第1-2周</span></div>
+    <div class="keyframes" data-bvid="BV1M2c5zGEb4" aria-label="弹力带划船真实视频关键帧">
+      <p class="keyframes-title">先看姿势 · 手臂前伸 → 屈肘拉回</p>
+      <div class="keyframes-grid"><figure><a href="img/keyframes/row-start.jpg" target="_blank" rel="noopener" aria-label="放大：弹力带划船，原视频2:03：看坐姿、屈膝与手臂前伸位置。"><img src="img/keyframes/row-start.jpg" width="1336" height="752" loading="lazy" alt="弹力带划船，原视频2:03：看坐姿、屈膝与手臂前伸位置。"></a><figcaption><strong>① 手臂前伸 · 2:03</strong>看坐姿、屈膝与手臂前伸位置。</figcaption></figure><figure><a href="img/keyframes/row-action.jpg" target="_blank" rel="noopener" aria-label="放大：弹力带划船，原视频2:06：看手部、肘部与躯干的相对位置。"><img src="img/keyframes/row-action.jpg" width="1336" height="752" loading="lazy" alt="弹力带划船，原视频2:06：看手部、肘部与躯干的相对位置。"></a><figcaption><strong>② 屈肘拉回 · 2:06</strong>看手部、肘部与躯干的相对位置。</figcaption></figure></div>
+      <p class="keyframes-source">来源：hklyfccnndf《彈力帶划船》 · <a href="https://www.bilibili.com/video/BV1M2c5zGEb4/?t=123" target="_blank" rel="noopener">从 2:03 看原视频 ↗</a><br>真实浏览器暂停截图 · 保留原字幕与水印 · 点击图片查看大图</p>
+      <p class="keyframes-note"><b>版本说明：</b>视频为脚底固定弹力带的坐姿版本；课表是门锚低位版本，固定点不同。原视频清晰度较低，点击大图查看；不要把脚底固定方式当作门锚安装示范。</p>
+    </div>
+    <ul class="cues">
+      <li>本课表为可靠门锚低位版；躯干稳定，按安装说明固定。</li>
+      <li>肘向后拉到腹部两侧，肩胛自然移动，不刻意夹到极限。</li>
+      <li>缓慢回放，避免耸肩、弓背或前后甩动。</li>
+    </ul>
+    <div class="err"><b>常见错误：</b>弓背、耸肩、身体大幅摆动；手臂或背部是否酸痛不能单独判定动作质量。</div>
+    <div class="check"><b>自检：</b>侧面录像检查腰背和躯干是否稳定、回放是否可控；不以次日酸痛评分。</div>
+    <div class="video-box"><button class="video-btn" data-bvid="BV1M2c5zGEb4">▶ 加载视频：弹力带划船详解（6分钟）</button></div>
+    <a class="app-link" href="https://www.bilibili.com/video/BV1M2c5zGEb4" target="_blank">在 B 站 App 打开 ↗</a>
+  </div>
+
+  <div class="card">
+    <div class="card-top"><h3>弹力带高位下拉</h3><span class="target">4×10-12</span><span class="badge b-core">🟠 第1-2周</span></div>
+    <ul class="cues">
+      <li>先确认高位门锚与拉力方向安全；坐姿或跪姿保持躯干稳定。</li>
+      <li>肘向下靠近体侧，在肩部无痛范围内下拉；不把头向前伸。</li>
+      <li>慢慢回放，不后仰猛拽或耸肩。</li>
+    </ul>
+    <div class="err"><b>常见错误：</b>身体大幅后仰变成划船、耸肩、拉到脖子后面（危险，永远拉向胸口）、只用手臂</div>
+    <div class="check"><b>自检：</b>检查躯干是否前后摆动、肩颈是否紧张；若疼痛或带子不稳就停止。</div>
+    <div class="video-box"><button class="video-btn" data-bvid="BV1ZW4y1p7UK">▶ 加载视频：居家弹力带高位下拉（2分钟）</button></div>
+    <a class="app-link" href="https://www.bilibili.com/video/BV1ZW4y1p7UK" target="_blank">在 B 站 App 打开 ↗</a>
+  </div>
+
+  <div class="card">
+    <div class="card-top"><h3>弹力带面拉</h3><span class="target">3×15</span><span class="badge b-core">🟠 第1-2周</span></div>
+    <div class="keyframes" data-bvid="BV1wZ421e7K2" aria-label="面拉真实视频关键帧">
+      <p class="keyframes-title">先看姿势 · 手臂前伸 → 拉回 / 外旋</p>
+      <div class="keyframes-grid"><figure><a href="img/keyframes/facepull-start.jpg" target="_blank" rel="noopener" aria-label="放大：面拉，原视频4:36：看手臂前伸和绳索方向。"><img src="img/keyframes/facepull-start.jpg" width="355" height="632" loading="lazy" alt="面拉，原视频4:36：看手臂前伸和绳索方向。"></a><figcaption><strong>① 手臂前伸 · 4:36</strong>看手臂前伸和绳索方向。</figcaption></figure><figure><a href="img/keyframes/facepull-action.jpg" target="_blank" rel="noopener" aria-label="放大：面拉，原视频4:40：看教练指导下手部拉回与外旋的位置。"><img src="img/keyframes/facepull-action.jpg" width="355" height="632" loading="lazy" alt="面拉，原视频4:40：看教练指导下手部拉回与外旋的位置。"></a><figcaption><strong>② 拉回 / 外旋 · 4:40</strong>看教练指导下手部拉回与外旋的位置。</figcaption></figure></div>
+      <p class="keyframes-source">来源：凯圣王《绳索面拉详解》 · <a href="https://www.bilibili.com/video/BV1wZ421e7K2/?t=276" target="_blank" rel="noopener">从 4:36 看原视频 ↗</a><br>真实浏览器暂停截图 · 保留原字幕与水印 · 点击图片查看大图</p>
+      <p class="keyframes-note"><b>版本说明：</b>视频使用健身房绳索器械，并有教练辅助指导；课表使用弹力带，器械、阻力与固定方式不同。竖屏图片仅移除播放器两侧空黑边，未裁切原视频画面。</p>
+    </div>
+    <ul class="cues">
+      <li>先按门锚说明可靠固定，双手握带，在可控轻阻力下开始。</li>
+      <li>向脸部方向拉，双手在耳旁分开；仅在肩部舒适范围内完成，不强扳外旋。</li>
+      <li>肩颈放松、躯干稳定；不能保证单一动作治疗圆肩或肩部问题。</li>
+    </ul>
+    <div class="err"><b>常见错误：</b>耸肩、拉向胸口（应拉向脸）、肘抬太高外展 90° 固定不动</div>
+    <div class="check"><b>自检：</b>正面与侧面录像检查肩膀不过度耸起、腰不后仰、双侧可控；上背发热不等于动作一定正确。</div>
+    <div class="video-box"><button class="video-btn" data-bvid="BV1wZ421e7K2">▶ 加载视频：面拉详解（凯圣王 · 7分钟）</button></div>
+    <a class="app-link" href="https://www.bilibili.com/video/BV1wZ421e7K2" target="_blank">在 B 站 App 打开 ↗</a>
+  </div>
+
+  <div class="card">
+    <div class="card-top"><h3>弹力带弯举</h3><span class="target">3×12-15</span><span class="badge b-later">⚪ 第3周起</span></div>
+    <ul class="cues">
+      <li>准备：双脚踩带，双手握两端，肘贴体侧固定</li>
+      <li>弯举至顶峰挤压 1 秒，慢放 2-3 秒到底（手臂不完全放松）</li>
+      <li>身体晃动=阻力太大</li>
+    </ul>
+    <div class="err"><b>常见错误：</b>甩身体借力、肘前移、半程只做一半</div>
+    <div class="check"><b>自检：</b>背贴墙做几组，能把借力感立刻暴露出来</div>
+    <div class="video-box"><button class="video-btn" data-bvid="BV1is4y1k7Hd">▶ 加载视频：弹力带弯举跟练循环（1分钟）</button></div>
+    <a class="app-link" href="https://www.bilibili.com/video/BV1is4y1k7Hd" target="_blank">在 B 站 App 打开 ↗</a>
+  </div>
+
+  <div class="card">
+    <div class="card-top"><h3>死虫式</h3><span class="target">3×10/侧</span><span class="badge b-core">🟠 第1-2周</span></div>
+    <div class="keyframes" data-bvid="BV1RXdUBiEsa" aria-label="死虫式真实视频关键帧">
+      <p class="keyframes-title">先看姿势 · 仰卧准备 → 对侧手脚伸展中</p>
+      <div class="keyframes-grid"><figure><a href="img/keyframes/deadbug-start.jpg" target="_blank" rel="noopener" aria-label="放大：死虫式，原视频0:35：看双手指向上方、双腿抬起屈膝。"><img src="img/keyframes/deadbug-start.jpg" width="355" height="632" loading="lazy" alt="死虫式，原视频0:35：看双手指向上方、双腿抬起屈膝。"></a><figcaption><strong>① 仰卧准备 · 0:35</strong>看双手指向上方、双腿抬起屈膝。</figcaption></figure><figure><a href="img/keyframes/deadbug-action.jpg" target="_blank" rel="noopener" aria-label="放大：死虫式，原视频1:09.8：观察对侧手脚分开伸展的过程。"><img src="img/keyframes/deadbug-action.jpg" width="355" height="632" loading="lazy" alt="死虫式，原视频1:09.8：观察对侧手脚分开伸展的过程。"></a><figcaption><strong>② 对侧手脚伸展中 · 1:09.8</strong>观察对侧手脚分开伸展的过程。</figcaption></figure></div>
+      <p class="keyframes-source">来源：哆戛酱-不是阿里嘎多《一个标准的死虫式动作》 · <a href="https://www.bilibili.com/video/BV1RXdUBiEsa/?t=35" target="_blank" rel="noopener">从 0:35 看原视频 ↗</a><br>真实浏览器暂停截图 · 保留原字幕与水印 · 点击图片查看大图</p>
+      <p class="keyframes-note"><b>版本说明：</b>选用准备与对侧伸展阶段，已排除原视频“同手同脚”的错误演示段。伸展幅度不按截图硬凑；竖屏图片仅移除播放器空黑边，保留原字幕与水印。</p>
+    </div>
+    <ul class="cues">
+      <li>仰卧，髋膝抬起，轻收腹并保持呼吸。</li>
+      <li>对侧手脚缓慢伸展，只伸到腰背和骨盆仍稳定的范围。</li>
+      <li>若腰明显拱起就缩小幅度或仅动一侧肢体；不要屏气硬压腰。</li>
+    </ul>
+    <div class="err"><b>常见错误：</b>下背离地拱起（腰酸=这个）、动作太快靠惯性、憋气</div>
+    <div class="check"><b>自检：</b>从侧面看伸展时腰背和骨盆是否明显改变；手掌能否塞入不是人人适用的唯一标准。</div>
+    <div class="video-box"><button class="video-btn" data-bvid="BV1RXdUBiEsa">▶ 加载视频：一个标准的死虫式（1分钟）</button></div>
+    <a class="app-link" href="https://www.bilibili.com/video/BV1RXdUBiEsa" target="_blank">在 B 站 App 打开 ↗</a>
+  </div>
+</section>
+
+<!-- ================= 周三 ================= -->
+<section id="wed">
+  <h2 class="day">周三 · LISS 有氧 + 恢复</h2>
+  <p class="day-note">快走 30-40min（能说完整句子的强度）+ 拉伸 + 真空腹。哮喘重点日：保暖、鼻呼吸、说不了完整句子就减速</p>
+
+  <div class="card">
+    <div class="card-top"><h3>真空腹（谭成义最推荐动作之一）</h3><span class="badge b-core">🟠 第1-2周</span></div>
+    <ul class="cues">
+      <li>原计划为3×20秒，涉及特殊收腹/呼吸控制；暂不放入每日必做清单。</li>
+      <li>有哮喘、屏气不适或不确定适用性时，先向专业人员确认；不以腰围瞬时变小判断训练效果。</li>
+    </ul>
+    <div class="err"><b>常见错误：</b>憋气硬撑（应保持浅呼吸）、用胸肩代偿、饭后做（空腹才有效）</div>
+    <div class="check"><b>自检：</b>出现头晕、胸闷、喘鸣或异常气短立即停止并按行动计划处理。</div>
+    <div class="video-box"><button class="video-btn" data-bvid="BV1Bf4y1X72h">▶ 加载视频：真空腹 12 分钟跟练（欧阳春晓）</button></div>
+    <a class="app-link" href="https://www.bilibili.com/video/BV1Bf4y1X72h" target="_blank">在 B 站 App 打开 ↗</a>
+    <p class="alt">谭成义本人讲原理：<a href="https://www.bilibili.com/video/BV1Ehn7zmEHN" target="_blank">BV1Ehn7zmEHN 最推荐的两个腹肌动作</a></p>
+  </div>
+</section>
+
+<!-- ================= 周四 腿臀 ================= -->
+<section id="thu">
+  <h2 class="day">周四 · 腿臀</h2>
+  <p class="day-note">带负重深蹲 4×12-15 ｜ 保加利亚分腿蹲 3×8-10/腿 ｜ 单腿罗马尼亚硬拉 3×10/腿 ｜ 带侧走 3×15/向 ｜ 提踵 3×15-20</p>
+
+  <div class="card">
+    <div class="card-top"><h3>弹力带深蹲</h3><span class="target">4×12-15</span><span class="badge b-core">🟠 第1-2周</span></div>
+    <div class="keyframes" data-bvid="BV1Eo4y1f7Nh" aria-label="弹力带深蹲真实视频关键帧">
+      <p class="keyframes-title">先看姿势 · 准备姿势 → 下蹲姿势</p>
+      <div class="keyframes-grid"><figure><a href="img/keyframes/squat-start.jpg" target="_blank" rel="noopener" aria-label="放大：弹力带深蹲，原视频0:35：看站距、脚下带子和双手位置。"><img src="img/keyframes/squat-start.jpg" width="1336" height="752" loading="lazy" alt="弹力带深蹲，原视频0:35：看站距、脚下带子和双手位置。"></a><figcaption><strong>① 准备姿势 · 0:35</strong>看站距、脚下带子和双手位置。</figcaption></figure><figure><a href="img/keyframes/squat-action.jpg" target="_blank" rel="noopener" aria-label="放大：弹力带深蹲，原视频0:44.5：对照髋、膝和躯干的位置变化。"><img src="img/keyframes/squat-action.jpg" width="1336" height="752" loading="lazy" alt="弹力带深蹲，原视频0:44.5：对照髋、膝和躯干的位置变化。"></a><figcaption><strong>② 下蹲姿势 · 0:44.5</strong>对照髋、膝和躯干的位置变化。</figcaption></figure></div>
+      <p class="keyframes-source">来源：大奎1990《【家庭健身】 弹力带深蹲》 · <a href="https://www.bilibili.com/video/BV1Eo4y1f7Nh/?t=35" target="_blank" rel="noopener">从 0:35 看原视频 ↗</a><br>真实浏览器暂停截图 · 保留原字幕与水印 · 点击图片查看大图</p>
+      <p class="keyframes-note"><b>版本说明：</b>截图是手持弹力带版本；下方课表文字是绕肩版本，固定方式不同。截图用于姿势对照，不代表每个人都应达到相同蹲深，也不能替代完整动态演示。</p>
+    </div>
+    <ul class="cues">
+      <li>先选自重或可控轻阻力，双脚稳定着地，膝盖大体随脚尖方向移动。</li>
+      <li>髋膝配合下蹲，保持躯干可控；蹲深以个体活动度、平衡和无痛范围为准。</li>
+      <li>课表为绕肩带版，截图为手持带版；先学相应安装，不照图混用固定方式。</li>
+    </ul>
+    <div class="err"><b>常见错误：</b>脚跟失去稳定、失控下落、腰背明显失控；不把固定膝角或大腿平行当统一门槛。</div>
+    <div class="check"><b>自检：</b>侧面和正面录像观察脚是否稳定、膝髋是否可控；无需强求小腿与躯干平行。</div>
+    <div class="video-box"><button class="video-btn" data-bvid="BV1Eo4y1f7Nh">▶ 加载视频：家庭健身弹力带深蹲（1.5分钟）</button></div>
+    <a class="app-link" href="https://www.bilibili.com/video/BV1Eo4y1f7Nh" target="_blank">在 B 站 App 打开 ↗</a>
+  </div>
+
+  <div class="card">
+    <div class="card-top"><h3>保加利亚分腿蹲（后脚垫椅）</h3><span class="target">3×8-10/腿</span><span class="badge b-core">🟠 第1-2周</span></div>
+    <div class="keyframes" data-bvid="BV12Hpez1EVv" aria-label="保加利亚分腿蹲真实视频关键帧">
+      <p class="keyframes-title">先看姿势 · 后脚放好 / 准备 → 负重下蹲</p>
+      <div class="keyframes-grid"><figure><a href="img/keyframes/split-start.jpg" target="_blank" rel="noopener" aria-label="放大：保加利亚分腿蹲，原视频0:56：后脚搭在长凳上，观察前后脚的位置。"><img src="img/keyframes/split-start.jpg" width="1336" height="752" loading="lazy" alt="保加利亚分腿蹲，原视频0:56：后脚搭在长凳上，观察前后脚的位置。"></a><figcaption><strong>① 后脚放好 / 准备 · 0:56</strong>后脚搭在长凳上，观察前后脚的位置。</figcaption></figure><figure><a href="img/keyframes/split-action.jpg" target="_blank" rel="noopener" aria-label="放大：保加利亚分腿蹲，原视频3:10：看前腿、后膝与躯干的相对位置。"><img src="img/keyframes/split-action.jpg" width="1336" height="752" loading="lazy" alt="保加利亚分腿蹲，原视频3:10：看前腿、后膝与躯干的相对位置。"></a><figcaption><strong>② 负重下蹲 · 3:10</strong>看前腿、后膝与躯干的相对位置。</figcaption></figure></div>
+      <p class="keyframes-source">来源：跟着油管去健身《别再把保加利亚分腿蹲搞砸了（正确姿势！）》 · <a href="https://www.bilibili.com/video/BV12Hpez1EVv/?t=56" target="_blank" rel="noopener">从 0:56 看原视频 ↗</a><br>真实浏览器暂停截图 · 保留原字幕与水印 · 点击图片查看大图</p>
+      <p class="keyframes-note"><b>版本说明：</b>两帧来自同一视频的不同讲解段；第一帧空手摆位，第二帧持哑铃示范。器械和重量不等于课表要求，请结合完整视频理解，不照搬示范者的蹲深。</p>
+    </div>
+    <ul class="cues">
+      <li>后脚轻放在稳固支撑上；先用自重，可扶稳固物保持平衡。</li>
+      <li>前脚位置以能稳定下蹲为准，前腿主导发力，后脚辅助平衡。</li>
+      <li>上下缓慢，膝盖随脚尖方向，幅度以无痛可控为限，不强求统一躯干角度。</li>
+    </ul>
+    <div class="err"><b>常见错误：</b>前膝盖内扣、步距太短导致膝盖猛前顶、后腿发力太多、身体大幅摇晃</div>
+    <div class="check"><b>自检：</b>能否在不摇晃的情况下控制下降与起身；不要训练中抬走后脚测试平衡。</div>
+    <div class="video-box"><button class="video-btn" data-bvid="BV12Hpez1EVv">▶ 加载视频：别再把保加利亚分腿蹲搞砸了（5分钟）</button></div>
+    <a class="app-link" href="https://www.bilibili.com/video/BV12Hpez1EVv" target="_blank">在 B 站 App 打开 ↗</a>
+  </div>
+
+  <div class="card">
+    <div class="card-top"><h3>单腿罗马尼亚硬拉</h3><span class="target">3×10/腿</span><span class="badge b-core">🟠 第1-2周</span></div>
+    <div class="keyframes" data-bvid="BV1Q5411H7vW" aria-label="单腿罗马尼亚硬拉真实视频关键帧">
+      <p class="keyframes-title">先看姿势 · 站立准备 → 髋部铰链 / 前倾</p>
+      <div class="keyframes-grid"><figure><a href="img/keyframes/rdl-start.jpg" target="_blank" rel="noopener" aria-label="放大：单腿罗马尼亚硬拉，原视频5:40：看支撑脚、持壶手与躯干位置。"><img src="img/keyframes/rdl-start.jpg" width="1336" height="752" loading="lazy" alt="单腿罗马尼亚硬拉，原视频5:40：看支撑脚、持壶手与躯干位置。"></a><figcaption><strong>① 站立准备 · 5:40</strong>看支撑脚、持壶手与躯干位置。</figcaption></figure><figure><a href="img/keyframes/rdl-action.jpg" target="_blank" rel="noopener" aria-label="放大：单腿罗马尼亚硬拉，原视频5:44：对照躯干与后抬腿的连线、髋部位置。"><img src="img/keyframes/rdl-action.jpg" width="1336" height="752" loading="lazy" alt="单腿罗马尼亚硬拉，原视频5:44：对照躯干与后抬腿的连线、髋部位置。"></a><figcaption><strong>② 髋部铰链 / 前倾 · 5:44</strong>对照躯干与后抬腿的连线、髋部位置。</figcaption></figure></div>
+      <p class="keyframes-source">来源：戴夫健身《「深蹲大学」如何做单腿罗马尼亚硬拉》 · <a href="https://www.bilibili.com/video/BV1Q5411H7vW/?t=340" target="_blank" rel="noopener">从 5:40 看原视频 ↗</a><br>真实浏览器暂停截图 · 保留原字幕与水印 · 点击图片查看大图</p>
+      <p class="keyframes-note"><b>版本说明：</b>视频此段用辅助弹力带提示姿势，并有教练在旁指导；辅助带不是课表新增要求，壶铃重量也不按画面照搬。</p>
+    </div>
+    <ul class="cues">
+      <li>对侧持壶版：左脚支撑、右手持壶、右腿向后伸；换侧时相反。</li>
+      <li>支撑膝微屈，髋向后移，躯干与后伸腿配合前倾；可用空手扶稳。</li>
+      <li>骨盆尽量朝地面、腰背稳定，下降到仍能控制的位置再回起。</li>
+    </ul>
+    <div class="err"><b>常见错误：</b>弓背/圆背、髋部外翻旋转、用腰"抬"起来而不是夹臀、幅度贪大</div>
+    <div class="check"><b>自检：</b>背面看骨盆是否明显翻开，侧面看是否靠弯腰下探；平衡差先不加负重。</div>
+    <div class="video-box"><button class="video-btn" data-bvid="BV1Q5411H7vW">▶ 加载视频：如何做单腿罗马尼亚硬拉（戴夫健身 · 9分钟）</button></div>
+    <a class="app-link" href="https://www.bilibili.com/video/BV1Q5411H7vW" target="_blank">在 B 站 App 打开 ↗</a>
+  </div>
+
+  <div class="card">
+    <div class="card-top"><h3>弹力带侧向行走（臀中肌）</h3><span class="target">3×15/向</span><span class="badge b-later">⚪ 第3周起</span></div>
+    <ul class="cues">
+      <li>准备：带绕脚踝上方，微半蹲，上身稳定</li>
+      <li>横向走 15 步再走回，全程保持带子张力不松</li>
+      <li>脚落地轻，膝盖对脚尖不内扣</li>
+    </ul>
+    <div class="err"><b>常见错误：</b>站太直（应保持半蹲）、步子太大带子松掉、膝盖内扣</div>
+    <div class="check"><b>自检：</b>观察小步横移时膝盖、脚尖方向和骨盆是否稳定；臀部酸胀不作为完成标准。</div>
+    <div class="video-box"><button class="video-btn" data-bvid="BV1Vr4y1Q7fg">▶ 加载视频：弹力带侧步走示范（1分钟）</button></div>
+    <a class="app-link" href="https://www.bilibili.com/video/BV1Vr4y1Q7fg" target="_blank">在 B 站 App 打开 ↗</a>
+    <p class="alt">进阶纠错向：<a href="https://www.bilibili.com/video/BV13h4y1R7x9" target="_blank">解构运动：别只做横移练臀中肌</a></p>
+  </div>
+
+  <div class="card">
+    <div class="card-top"><h3>提踵</h3><span class="target">3×15-20</span><span class="badge b-later">⚪ 第3周起</span></div>
+    <ul class="cues">
+      <li>先在平地扶稳固物提踵，保持身体直立，双脚受力稳定。</li>
+      <li>缓慢抬高脚跟、停顿、可控回落；站阶梯边缘版待平衡稳定后再学。</li>
+    </ul>
+    <div class="err"><b>常见错误：</b>速度太快靠弹跳、幅度只做一半、重心左右倒</div>
+    <div class="check"><b>自检：</b>是否弹跳借力或脚踝明显向两侧歪；降低幅度并保持可控。</div>
+    <div class="video-box"><button class="video-btn" data-bvid="BV1ZLuxz6Eyk">▶ 加载视频：提踵训练教学（2分钟）</button></div>
+    <a class="app-link" href="https://www.bilibili.com/video/BV1ZLuxz6Eyk" target="_blank">在 B 站 App 打开 ↗</a>
+  </div>
+</section>
+
+<!-- ================= 周六 核心 ================= -->
+<section id="sat">
+  <h2 class="day">周六 · 核心（循环 ×3 轮）</h2>
+  <p class="day-note">卷腹 15 → 仰卧举腿 12 → 俄罗斯转体 20 → 鸟狗式 8/侧；另从周一/二挑 2 个弱项动作各 3×10-12</p>
+
+  <div class="card">
+    <div class="card-top"><h3>卷腹</h3><span class="target">×15</span><span class="badge b-later">⚪ 第3周起</span></div>
+    <ul class="cues">
+      <li>下背贴地，双手轻扶耳侧（不抱头），靠腹肌把肩胛骨卷离地约 30°</li>
+      <li>眼睛看天花板方向，下巴与胸口一拳距离</li>
+      <li>慢起慢落，不必起太高——卷腹不是仰卧起坐</li>
+    </ul>
+    <div class="err"><b>常见错误：</b>双手抱头用力掰脖子（脖子酸=这个）、起得太高变成仰卧起坐、腰离地</div>
+    <div class="check"><b>自检：</b>轻抬肩胛、颈部保持自然，不拉扯头部；颈部疼痛时停止，不能只凭能做几次判断。</div>
+    <div class="video-box"><button class="video-btn" data-bvid="BV1AY411j732">▶ 加载视频：一分钟卷腹示范（1分钟）</button></div>
+    <a class="app-link" href="https://www.bilibili.com/video/BV1AY411j732" target="_blank">在 B 站 App 打开 ↗</a>
+  </div>
+
+  <div class="card">
+    <div class="card-top"><h3>仰卧举腿</h3><span class="target">×12</span><span class="badge b-later">⚪ 第3周起</span></div>
+    <ul class="cues">
+      <li>仰卧，双腿先屈膝，双手放身体两侧，骨盆与腰背保持可控。</li>
+      <li>慢慢抬腿与回放，呼吸自然；腰背开始明显失控时缩小幅度或退阶。</li>
+    </ul>
+    <div class="err"><b>常见错误：</b>下背拱起离地（腰酸）、靠惯性甩腿、放得太低失控</div>
+    <div class="check"><b>自检：</b>腰背或骨盆开始失控就缩小幅度或屈膝；不以手掌能否塞入作为唯一标准。</div>
+    <div class="video-box"><button class="video-btn" data-bvid="BV18R4y1e7VP">▶ 加载视频：仰卧举腿教学（1分钟）</button></div>
+    <a class="app-link" href="https://www.bilibili.com/video/BV18R4y1e7VP" target="_blank">在 B 站 App 打开 ↗</a>
+  </div>
+
+  <div class="card">
+    <div class="card-top"><h3>鸟狗式</h3><span class="target">×8/侧</span><span class="badge b-later">⚪ 第3周起</span></div>
+    <ul class="cues">
+      <li>四点跪姿，手在肩下、膝在髋下</li>
+      <li>对侧手脚同时伸展至与躯干一条线，停 2 秒，收回来换边</li>
+      <li>想象背上放了一杯水，躯干稳定不晃不转</li>
+    </ul>
+    <div class="err"><b>常见错误：</b>腰塌或过度反弓、髋部旋转、抬太高变成"翘臀比赛"</div>
+    <div class="check"><b>自检：</b>对侧手脚伸出时骨盆和躯干不明显旋转；伸多高不重要，不必强求水平高度。</div>
+    <div class="video-box"><button class="video-btn" data-bvid="BV1ne411W7MV">▶ 加载视频：鸟狗式史上最全教程（2分钟）</button></div>
+    <a class="app-link" href="https://www.bilibili.com/video/BV1ne411W7MV" target="_blank">在 B 站 App 打开 ↗</a>
+  </div>
+
+  <div class="card">
+    <div class="card-top"><h3>俄罗斯转体（文字卡）</h3><span class="target">×20</span><span class="badge b-later">⚪ 第3周起</span></div>
+    <ul class="cues">
+      <li>坐姿双脚着地，躯干轻微后倾，在无痛范围小幅旋转。</li>
+      <li>先徒手、慢速，不甩手追求触地；有腰部不适时跳过并寻求指导。</li>
+    </ul>
+    <div class="err"><b>常见错误：</b>弓背塌腰、只甩手不转躯干、下背悬空硬撑</div>
+    <div class="check"><b>自检：</b>腰部不适时停止，不以侧腹酸胀证明正确。</div>
+  </div>
+</section>
+
+<section>
+  <div class="tips">
+    <b>纠错闭环</b>：每个新动作前 2 周，训练时用手机侧面拍 2-3 张关键帧（半程+全程），发给 AI 对照本手册要点逐项检查。动作定型后每周抽查 1-2 个即可。<br><br>
+    <b>疼痛规则</b>：关节痛（膝/肩/腰）= 立即停该动作，标记后告诉 AI 换替代动作；肌肉酸胀 = 正常。哮喘症状参照总览的哮喘硬规则。
+  </div>
+</section>
+
+<dialog class="image-viewer" id="image-viewer" aria-labelledby="image-viewer-title" aria-describedby="image-viewer-caption">
+  <div class="image-viewer-bar"><h2 id="image-viewer-title">动作图片 · 放大查看</h2><button type="button" class="image-viewer-close" autofocus>✕ 关闭</button></div>
+  <figure class="image-viewer-figure"><img alt=""><figcaption id="image-viewer-caption"></figcaption></figure>
+</dialog>
+
+<script>
+(function(){
+  var viewer=document.getElementById('image-viewer');
+  if(viewer && typeof viewer.showModal==='function'){
+    var opener=null, previousOverflow='', previousScrollX=0, previousScrollY=0;
+    var viewerImage=viewer.querySelector('img');
+    document.querySelectorAll('.keyframes figure > a').forEach(function(link){
+      link.setAttribute('aria-haspopup','dialog');
+      link.setAttribute('aria-controls','image-viewer');
+      link.addEventListener('click',function(event){
+        if(event.button!==0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        opener=link;
+        previousScrollX=window.scrollX;
+        previousScrollY=window.scrollY;
+        var image=link.querySelector('img');
+        viewerImage.src=link.href;
+        viewerImage.alt=image.alt;
+        document.getElementById('image-viewer-caption').textContent=image.alt;
+        previousOverflow=document.documentElement.style.overflow;
+        viewer.showModal();
+        document.documentElement.style.overflow='hidden';
+      });
+    });
+    viewer.querySelector('.image-viewer-close').addEventListener('click',function(){ viewer.close(); });
+    viewer.addEventListener('click',function(event){ if(event.target===viewer) viewer.close(); });
+    viewer.addEventListener('keydown',function(event){
+      if(event.key==='Tab'){
+        event.preventDefault();
+        viewer.querySelector('.image-viewer-close').focus();
+      }
+    });
+    viewer.addEventListener('close',function(){
+      document.documentElement.style.overflow=previousOverflow;
+      viewerImage.removeAttribute('src');
+      if(opener) opener.focus({preventScroll:true});
+      window.scrollTo(previousScrollX,previousScrollY);
+    });
+  }
+  /* 六个双图动作按本轮截图重核时间；其余沿用原手册时间点 */
+  var T = {
+    BV1Ba411q71c:81, BV1p3411t7y8:127, BV1Lb411t7G1:106, BV1Q34y1j79r:98,
+    BV1M2c5zGEb4:123, BV1wZ421e7K2:276, BV1RXdUBiEsa:35, BV1Bf4y1X72h:110,
+    BV1Eo4y1f7Nh:35, BV12Hpez1EVv:56, BV1Q5411H7vW:340
+  };
+  /* 跟练/合集视频分段跳转（秒），来自评论区时间轴 */
+  var CH = {
+    BV1MvwxzGEio:[[86,'绕肩'],[187,'Y字伸展'],[272,'倒立俯卧撑'],[360,'对握俯卧撑'],[496,'哑铃卧推'],[770,'双杆臂屈伸'],[890,'哑铃飞鸟'],[1015,'颈后臂屈伸'],[1080,'俯身臂屈伸']],
+    BV1LbcWzyE64:[[34,'单腿划船+推肩'],[121,'单腿悬空下坐'],[235,'保加利亚蹲'],[348,'髋前顶保加利亚'],[552,'提踵'],[678,'健腹轮'],[774,'卷腹']],
+    BV1oEwZzVEP4:[[50,'平板支撑'],[180,'动态平板'],[257,'健腹轮'],[435,'单手划船'],[670,'引体向上'],[820,'哑铃划船'],[977,'交替弯举'],[1065,'锤式弯举']],
+    BV1zE411n7R2:[[174,'胸'],[355,'背'],[476,'手臂'],[657,'肩'],[792,'臀腿']]
+  };
+  function fmt(s){ return Math.floor(s/60)+':'+('0'+(s%60)).slice(-2); }
+  function buildSrc(bvid,t,auto){
+    var s='https://player.bilibili.com/player.html?bvid='+bvid+'&page=1&danmaku=0';
+    if(t) s+='&t='+t;
+    if(auto) s+='&autoplay=1&muted=1';
+    return s;
+  }
+  function load(box,bvid,t,auto){
+    collapse(box);
+    var iframe=document.createElement('iframe');
+    iframe.src=buildSrc(bvid,t,auto);
+    iframe.allowFullscreen=true;
+    iframe.loading='lazy';
+    var actions=box.querySelector('.v-actions');
+    var close=document.createElement('button');
+    close.className='close-btn';
+    close.textContent='✕ 收起视频';
+    close.addEventListener('click',function(){ collapse(box); });
+    box.insertBefore(iframe,actions);
+    box.insertBefore(close,actions);
+    actions.style.display='none';
+    box.dataset.open='1';
+  }
+  function collapse(box){
+    if(box.dataset.open!=='1') return;
+    box.querySelectorAll('iframe, .close-btn').forEach(function(el){ el.remove(); });
+    var a=box.querySelector('.v-actions');
+    if(a) a.style.display='';
+    box.dataset.open='0';
+  }
+  document.querySelectorAll('.video-box').forEach(function(box){
+    var btns=Array.prototype.slice.call(box.querySelectorAll('.video-btn'));
+    if(!btns.length) return;
+    if(box.querySelector(':scope > .v-actions')) return;
+    var actions=document.createElement('div');
+    actions.className='v-actions';
+    box.insertBefore(actions,box.firstChild);
+    btns.forEach(function(btn){
+      actions.appendChild(btn);
+      var bvid=btn.getAttribute('data-bvid');
+      btn.addEventListener('click',function(){ load(box,bvid,0,false); });
+      var t=T[bvid];
+      if(t){
+        var demo=document.createElement('button');
+        demo.className='video-btn demo';
+        demo.textContent='⏩ 示范段直达 '+fmt(t);
+        demo.addEventListener('click',function(){ load(box,bvid,t,true); });
+        actions.appendChild(demo);
+      }
+      var chs=CH[bvid];
+      if(chs){
+        chs.forEach(function(c){
+          var cb=document.createElement('button');
+          cb.className='video-btn chap';
+          cb.textContent=c[1]+' '+fmt(c[0]);
+          cb.addEventListener('click',function(){ load(box,bvid,c[0],true); });
+          actions.appendChild(cb);
+        });
+      }
+      {
+        var card=box.closest('.card');
+        var link=card&&card.querySelector('.app-link');
+        if(t&&link) link.href='https://www.bilibili.com/video/'+bvid+'?t='+t;
+      }
+    });
+  });
+  var all=document.createElement('button');
+  all.id='collapse-all';
+  all.textContent='全部收起';
+  all.addEventListener('click',function(){
+    document.querySelectorAll('.video-box[data-open="1"]').forEach(collapse);
+  });
+  document.body.appendChild(all);
+})();
+</script>
+</body>
+</html>
