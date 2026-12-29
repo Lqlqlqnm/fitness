@@ -1,11 +1,11 @@
 /* 静态资源有改动时同步更新版本；不缓存第三方请求或任何健康记录。 */
 'use strict';
-const VERSION = '20261220-3';
+const VERSION = '20261229-7';
 const PREFIX = 'fitness-offline:' + encodeURIComponent(self.registration.scope) + ':';
 const CACHE = PREFIX + VERSION;
 const ASSETS = [
   './index.html', './动作手册.html', './manifest.webmanifest',
-  './assets/style.css', './assets/data.js', './assets/core.js', './assets/app.js', './assets/offline.js',
+  './assets/style.css', './assets/editorial.css', './assets/data.js', './assets/core.js', './assets/menu.js', './assets/journey.js', './assets/app.js', './assets/offline.js',
   './img/icons/icon-192.png', './img/icons/icon-512.png', './img/icons/apple-touch-icon.png',
   './img/keyframes/birddog-action.jpg',
   './img/keyframes/birddog-start.jpg',
